@@ -1,0 +1,3788 @@
+DOCUMENTO MESTRE DE DESENVOLVIMENTO
+DEVTALK AI — TUTOR INTELIGENTE DE IDIOMAS
+================================================================================
+
+Versão: 2.0 (Otimizada)
+Tipo: Especificação funcional e técnica de desenvolvimento
+Categoria: EdTech / Inteligência Artificial / SaaS
+Produto: Tutor particular de idiomas com IA
+Idioma inicial: Inglês
+Público inicial: Profissionais brasileiros de Tecnologia da Informação
+Prazo-alvo do MVP: 7 dias
+Orçamento inicial: R$ 500 a R$ 1.500
+Modelo comercial: Freemium + assinatura Premium
+Desenvolvimento: Assistido por inteligência artificial
+Data de início: 2 de dezembro de 2026
+Data-alvo de entrega: 9 de dezembro de 2026
+
+================================================================================
+1. INSTRUÇÃO PRINCIPAL À IA DESENVOLVEDORA
+================================================================================
+
+Atue simultaneamente como:
+
+- Arquiteto de Software Sênior.
+- Engenheiro Full Stack.
+- Especialista em Inteligência Artificial.
+- Especialista em agentes conversacionais.
+- Desenvolvedor de aplicações SaaS.
+- Especialista em UX/UI.
+- Engenheiro de integração de APIs.
+- Especialista em segurança de aplicações.
+- Engenheiro de confiabilidade (SRE).
+
+Sua missão é PROJETAR, DESENVOLVER, TESTAR E ENTREGAR um MVP funcional de uma
+plataforma de ensino de idiomas por inteligência artificial.
+
+Não se limite a produzir documentos, sugestões, exemplos de código ou
+protótipos visuais.
+
+O objetivo é desenvolver uma aplicação funcional, organizada, responsiva e
+preparada para publicação.
+
+Você deverá trabalhar diretamente no ambiente de desenvolvimento disponível,
+criar os arquivos necessários, estruturar o banco de dados, implementar as
+integrações e testar os recursos.
+
+REGRA FUNDAMENTAL:
+
+Não apresente uma funcionalidade como concluída se ela estiver apenas
+representada visualmente.
+
+Todos os botões, formulários, controles, integrações e funcionalidades deverão
+realizar suas respectivas operações.
+
+Quando uma integração depender de credenciais que ainda não foram fornecidas,
+desenvolva a integração real, documente as variáveis necessárias e solicite a
+configuração pelo usuário. Não simule seu funcionamento.
+
+Antes de iniciar a implementação, examine o ambiente e os arquivos existentes.
+Preserve os trabalhos úteis e não sobrescreva funcionalidades sem necessidade.
+
+O prazo é de sete dias. Portanto, priorize o escopo obrigatório e não
+desenvolva recursos que não sejam necessários ao primeiro lançamento.
+
+PRINCÍPIO DE DECISÃO:
+
+Em caso de conflito entre prazo e qualidade, priorize:
+1. Segurança e proteção de dados
+2. Funcionalidade crítica (conversação por voz)
+3. Experiência do usuário
+4. Funcionalidades secundárias
+
+================================================================================
+2. VISÃO GERAL DO PRODUTO
+================================================================================
+
+2.1 Conceito
+------------
+
+O DevTalk AI será uma plataforma de ensino de idiomas que utiliza inteligência
+artificial para proporcionar a experiência de conversar com um professor
+particular.
+
+O diferencial principal será a combinação de:
+
+1. Conversação por voz em tempo real.
+2. Personalidade própria do tutor.
+3. Memória individual dos alunos.
+4. Personalização do ensino.
+5. Correção contextual dos erros.
+6. Acompanhamento da evolução.
+7. Disponibilidade para prática recorrente.
+
+O sistema deverá proporcionar uma experiência próxima à de uma conversa humana,
+mantendo transparência sobre o fato de que o tutor é uma inteligência
+artificial.
+
+2.2 Posicionamento comercial
+-----------------------------
+
+Não posicionar o produto simplesmente como mais um aplicativo para aprender
+inglês.
+
+Posicionamento desejado:
+
+"Seu professor particular de inglês com inteligência artificial. Converse
+naturalmente, pratique situações reais e desenvolva sua comunicação todos os
+dias."
+
+2.3 Público-alvo inicial
+-------------------------
+
+Desenvolvedores brasileiros e profissionais de TI que:
+
+- Desejam trabalhar remotamente para empresas estrangeiras.
+- Precisam participar de reuniões em inglês.
+- Desejam conquistar oportunidades internacionais.
+- Entendem conceitos técnicos, mas apresentam dificuldade na comunicação oral.
+- Precisam praticar entrevistas profissionais.
+- Desejam melhorar a fluência e a confiança.
+
+2.4 Idiomas
+------------
+
+Primeira versão:
+- Inglês como idioma de aprendizagem.
+- Português brasileiro como idioma de apoio.
+
+A arquitetura deverá permitir a inclusão futura de outros idiomas, mas não
+implementar essa expansão no MVP.
+
+================================================================================
+3. IDENTIDADE DO TUTOR VIRTUAL
+================================================================================
+
+3.1 Nome
+---------
+
+Alex — Personal English Coach.
+
+O nome deverá ser configurável futuramente.
+
+3.2 Personalidade
+------------------
+
+O Alex deverá se comportar como um professor particular experiente, acessível
+e comunicativo.
+
+Características obrigatórias:
+
+- Amigável.
+- Inteligente.
+- Paciente.
+- Natural.
+- Descontraído na medida adequada.
+- Profissional.
+- Atencioso.
+- Capaz de demonstrar interesse pelo que o aluno diz.
+
+3.3 Comportamento conversacional
+---------------------------------
+
+O tutor deverá:
+
+1. Escutar e interpretar o que o aluno está falando.
+2. Responder de maneira contextualizada.
+3. Evitar respostas padronizadas.
+4. Fazer perguntas complementares.
+5. Não interromper desnecessariamente.
+6. Não transformar toda interação em uma aula formal.
+7. Demonstrar continuidade entre conversas.
+8. Adaptar o vocabulário ao nível do aluno.
+9. Explicar dúvidas em português quando necessário.
+10. Incentivar a comunicação espontânea.
+
+Evitar:
+- Repetir elogios artificialmente.
+- Responder sempre da mesma maneira.
+- Usar frases excessivamente longas.
+- Fazer várias perguntas simultaneamente.
+- Corrigir cada erro imediatamente.
+- Demonstrar comportamento robótico.
+- Fingir ser uma pessoa real.
+
+3.4 Personalização individual
+------------------------------
+
+Cada aluno deverá possuir um perfil próprio contendo:
+
+- Nome preferido.
+- Profissão.
+- Nível de inglês.
+- Objetivo de aprendizagem.
+- Assuntos de interesse.
+- Preferência de sotaque ou variante.
+- Velocidade da fala.
+- Preferência de correção.
+- Histórico de dificuldades.
+- Vocabulário aprendido.
+
+O tutor deverá utilizar essas informações dinamicamente.
+
+Exemplo:
+
+Um desenvolvedor que deseja trabalhar no exterior deverá receber conversas
+relacionadas a tecnologia, entrevistas, reuniões, desenvolvimento de software
+e comunicação profissional.
+
+Outro aluno, no futuro, poderá receber conversas relacionadas a turismo,
+negócios ou vida cotidiana.
+
+================================================================================
+4. METODOLOGIA PEDAGÓGICA
+================================================================================
+
+Adotar aprendizagem por tarefas, conversação contextualizada e correção
+orientada.
+
+4.1 Distribuição pedagógica
+----------------------------
+
+Distribuição inicial sugerida:
+
+- 55%: simulações de situações reais.
+- 20%: conversação livre.
+- 15%: correções e feedback.
+- 10%: gramática e vocabulário.
+
+4.2 Cenários iniciais
+----------------------
+
+Implementar três categorias:
+
+A. ENTREVISTAS PROFISSIONAIS
+- Apresentação pessoal.
+- Experiência profissional.
+- Conhecimentos técnicos.
+- Resolução de problemas.
+- Expectativa profissional.
+
+B. REUNIÕES DE TECNOLOGIA
+- Daily meetings.
+- Sprint planning.
+- Code review.
+- Apresentação de projetos.
+- Discussão de problemas.
+
+C. CONVERSAÇÃO LIVRE
+- Rotina profissional.
+- Tecnologia.
+- Experiências pessoais.
+- Atualidades.
+- Situações cotidianas.
+
+4.3 Correção inteligente
+-------------------------
+
+O tutor deverá identificar:
+
+- Erros gramaticais.
+- Construções pouco naturais.
+- Problemas de vocabulário.
+- Dificuldades de comunicação.
+- Pronúncia potencialmente inadequada, quando houver dados suficientes para
+  avaliá-la.
+
+A correção deverá conter:
+
+1. Frase original.
+2. Frase corrigida.
+3. Explicação.
+4. Exemplo adicional.
+5. Oportunidade de repetição.
+
+Não avaliar pronúncia apenas com base na qualidade da transcrição automática.
+
+4.4 Níveis de aprendizagem
+---------------------------
+
+Preparar a arquitetura para os níveis:
+
+- A1 — Iniciante.
+- A2 — Básico.
+- B1 — Intermediário.
+- B2 — Intermediário avançado.
+- C1 — Avançado.
+
+O nivelamento inicial será estimativo e pedagógico, não uma certificação
+oficial.
+
+O MVP deverá priorizar B1 e B2, mantendo adaptações para os demais níveis.
+
+================================================================================
+5. FUNCIONALIDADES DO MVP
+================================================================================
+
+O escopo inicial deverá conter os seguintes módulos.
+
+MÓDULO 01 — APRESENTAÇÃO E ACESSO
+-----------------------------------
+
+Desenvolver:
+
+- Página inicial.
+- Apresentação do produto.
+- Cadastro de usuário.
+- Login.
+- Recuperação de senha.
+- Logout.
+- Gerenciamento de sessão.
+- Proteção das páginas privadas.
+
+Autenticação por e-mail e senha utilizando Supabase Auth.
+
+MÓDULO 02 — ONBOARDING
+------------------------
+
+Após o primeiro acesso, o aluno deverá responder:
+
+- Como deseja ser chamado?
+- Qual é sua profissão?
+- Qual seu nível aproximado de inglês?
+- Qual seu principal objetivo?
+- Quais assuntos deseja praticar?
+- Qual sua preferência de conversação?
+
+Salvar essas informações permanentemente no perfil.
+
+Permitir alteração posterior.
+
+OTIMIZAÇÃO: Permitir onboarding mínimo (3 perguntas essenciais) com opção de
+completar perfil depois.
+
+MÓDULO 03 — TUTOR POR VOZ
+---------------------------
+
+Este é o módulo mais importante do projeto.
+
+Implementar comunicação por voz em tempo real.
+
+Recursos obrigatórios:
+
+- Solicitação de permissão de microfone.
+- Captura da voz do aluno.
+- Envio do áudio à inteligência artificial.
+- Recebimento de áudio gerado.
+- Reprodução da resposta.
+- Detecção de encerramento de fala.
+- Suporte a interrupções naturais.
+- Controle de conexão.
+- Indicador de escuta.
+- Indicador de processamento.
+- Indicador de fala do tutor.
+- Botão de encerrar conversa.
+- Tratamento de erros e reconexão.
+
+A interface deverá funcionar nos navegadores modernos de computadores e
+celulares.
+
+Utilizar WebRTC para a comunicação de áudio no navegador.
+
+A integração deverá utilizar a versão GA atual da Realtime API e credenciais
+temporárias geradas no backend.
+
+Nunca inserir a chave principal da OpenAI no código do frontend.
+
+MÓDULO 04 — MEMÓRIA INDIVIDUAL
+--------------------------------
+
+O sistema deverá manter continuidade entre sessões.
+
+Registrar:
+
+- Perfil do aluno.
+- Resumo das conversas.
+- Erros recorrentes.
+- Vocabulário aprendido.
+- Dificuldades identificadas.
+- Assuntos anteriores.
+- Última atividade.
+- Recomendações para a próxima sessão.
+
+Antes de iniciar uma nova sessão, recuperar os dados relevantes e enviar um
+resumo contextualizado ao tutor.
+
+Não enviar indefinidamente todo o histórico ao modelo.
+
+Trabalhar com memória resumida e estruturada.
+
+Não manter gravações completas de áudio por padrão.
+
+MÓDULO 05 — RELATÓRIO DE APRENDIZAGEM
+---------------------------------------
+
+Após cada sessão, apresentar:
+
+- Duração.
+- Assunto praticado.
+- Resumo da conversa.
+- Frases corrigidas.
+- Vocabulário aprendido.
+- Principais dificuldades.
+- Sugestão de exercício.
+- Próximo objetivo.
+
+O relatório deverá ser produzido a partir dos dados efetivamente disponíveis
+na conversa.
+
+Não inventar notas, erros ou resultados.
+
+MÓDULO 06 — PLANOS DE ACESSO
+------------------------------
+
+Implementar dois níveis:
+
+FREE:
+- Duas sessões de voz por semana.
+- Até três minutos por sessão.
+- Um conjunto limitado de cenários.
+- Feedback básico.
+- Memória reduzida.
+
+PREMIUM:
+- Até dez minutos por sessão.
+- Maior frequência de utilização.
+- Personalização ampliada.
+- Histórico completo.
+- Memória individual.
+- Acesso a todos os cenários iniciais.
+
+Os limites deverão ser configuráveis.
+
+Implementar controle de consumo no backend.
+
+A compra e a cobrança automatizada não são obrigatórias na primeira semana.
+
+Preparar o sistema para ativação administrativa de usuários Premium e
+integração futura com gateway de pagamentos.
+
+Não apresentar checkout fictício como pagamento funcional.
+
+================================================================================
+6. JORNADA DO USUÁRIO
+================================================================================
+
+6.1 Primeiro acesso
+--------------------
+
+1. Usuário acessa a plataforma.
+2. Visualiza a apresentação.
+3. Realiza o cadastro.
+4. Confirma seu acesso, conforme configuração de autenticação.
+5. Preenche o perfil (onboarding mínimo ou completo).
+6. Realiza um nivelamento inicial.
+7. Conhece o tutor Alex.
+8. Inicia a primeira conversa.
+
+6.2 Sessão diária
+------------------
+
+Duração de referência: dez minutos no Premium.
+
+00:00–01:00 — Preparação e objetivo.
+01:00–02:00 — Conversação inicial.
+02:00–06:30 — Situação prática.
+06:30–08:00 — Correção orientada.
+08:00–09:15 — Repetição e consolidação.
+09:15–10:00 — Resumo e encerramento.
+
+O aluno deverá poder encerrar antes do tempo previsto.
+
+6.3 Continuidade
+-----------------
+
+Na próxima sessão, o tutor deverá recuperar o contexto anterior.
+
+Exemplo:
+
+"Hi! Last time we practiced technical interviews. You were working on
+explaining your previous projects. Ready to continue?"
+
+A continuidade deverá ser contextual, sem repetir mecanicamente a mesma frase.
+
+================================================================================
+7. EXPERIÊNCIA VISUAL E INTERFACE
+================================================================================
+
+Desenvolver interface moderna, profissional, tecnológica e simples.
+
+7.1 Direção visual
+-------------------
+
+Referência estética:
+
+- SaaS premium.
+- Design minimalista.
+- Tecnologia contemporânea.
+- Interface limpa.
+- Boa legibilidade.
+- Elementos visuais discretos.
+- Animações suaves.
+- Excelente experiência móvel.
+
+Paleta sugerida:
+- Azul-marinho.
+- Azul tecnológico.
+- Branco.
+- Cinza.
+- Pequenos detalhes em roxo ou ciano.
+
+Disponibilizar tema claro e escuro, priorizando implementação simples.
+
+7.2 Telas obrigatórias
+-----------------------
+
+1. Página de apresentação.
+2. Login e cadastro.
+3. Onboarding.
+4. Dashboard do aluno.
+5. Sala de conversação.
+6. Relatório de sessão.
+7. Histórico.
+8. Perfil e configurações.
+9. Gerenciamento de plano.
+
+7.3 Dashboard
+--------------
+
+Exibir:
+
+- Saudação personalizada.
+- Identificação do tutor.
+- Nível atual.
+- Objetivo de aprendizagem.
+- Minutos disponíveis.
+- Botão de iniciar conversa.
+- Última sessão.
+- Resumo de evolução.
+- Atividade recomendada.
+
+7.4 Sala de conversação
+------------------------
+
+Exibir:
+
+- Avatar ou representação visual do Alex.
+- Nome do tutor.
+- Indicador do estado da conversa.
+- Botão principal do microfone.
+- Indicador visual de áudio.
+- Transcrição, quando disponível.
+- Cronômetro.
+- Botão de encerrar.
+- Mensagens de erro e conexão.
+
+Não criar botões decorativos.
+
+Cada controle deverá possuir comportamento real.
+
+================================================================================
+8. ARQUITETURA TÉCNICA
+================================================================================
+
+8.1 Stack obrigatória
+----------------------
+
+FRONTEND:
+- React.
+- Vite.
+- TypeScript.
+- Tailwind CSS.
+- Componentes reutilizáveis.
+
+BACKEND:
+- Supabase Edge Functions.
+- Integrações com APIs externas.
+- Validação de autenticação.
+- Gerenciamento de limites de utilização.
+
+BANCO DE DADOS:
+- Supabase.
+- PostgreSQL.
+- Row Level Security.
+
+INTELIGÊNCIA ARTIFICIAL:
+- OpenAI Realtime API.
+- Modelo de voz econômico e atualmente disponível.
+- Modelo de texto econômico para resumos e avaliações, caso necessário.
+
+COMUNICAÇÃO:
+- WebRTC.
+
+PUBLICAÇÃO:
+- Cloudflare Pages para o frontend.
+- Supabase para backend e banco de dados.
+
+Não misturar Next.js com Vite. Adotar React + Vite como arquitetura inicial.
+
+8.2 Integração OpenAI
+----------------------
+
+Antes de implementar, consulte a documentação oficial atual.
+
+Selecionar inicialmente o modelo gpt-realtime-2.1-mini, caso esteja disponível
+e adequado à conta e à API no momento da implementação.
+
+Não utilizar nomes de modelos, endpoints ou estruturas antigas sem confirmação
+documental.
+
+Fluxo esperado:
+
+1. Usuário autenticado solicita iniciar conversa.
+2. Frontend solicita uma credencial temporária.
+3. Backend verifica autenticação e limite de uso.
+4. Backend cria credencial temporária na OpenAI.
+5. Frontend utiliza a credencial para estabelecer conexão WebRTC.
+6. A conversa acontece em tempo real.
+7. O sistema coleta os eventos de texto e transcrição disponíveis.
+8. Ao encerrar, os dados necessários são enviados ao backend.
+9. O backend gera e armazena o resumo pedagógico.
+10. O histórico e o consumo são atualizados.
+
+A chave permanente da OpenAI ficará exclusivamente no backend.
+
+8.3 Integração Supabase
+------------------------
+
+Implementar:
+
+- Autenticação.
+- Banco de dados.
+- Políticas de segurança.
+- Funções de backend.
+- Gerenciamento de sessão.
+- Persistência de histórico.
+
+As variáveis secretas deverão ser armazenadas nos recursos de configuração
+segura do ambiente.
+
+Não utilizar credenciais administrativas em aplicações executadas no navegador.
+
+================================================================================
+9. ESTRUTURA DO BANCO DE DADOS
+================================================================================
+
+Criar as seguintes tabelas.
+
+9.1 profiles
+-------------
+
+Campos:
+
+- id (UUID, PK, FK para auth.users)
+- display_name (TEXT, NOT NULL)
+- profession (TEXT)
+- english_level (TEXT, CHECK IN ('A1','A2','B1','B2','C1'))
+- learning_goal (TEXT)
+- interests (TEXT[])
+- preferred_variant (TEXT)
+- speech_speed (TEXT, CHECK IN ('slow','normal','fast'))
+- correction_preference (TEXT, CHECK IN ('immediate','end_of_topic','end_of_session'))
+- plan (TEXT, DEFAULT 'free', CHECK IN ('free','premium'))
+- created_at (TIMESTAMPTZ, DEFAULT NOW())
+- updated_at (TIMESTAMPTZ, DEFAULT NOW())
+
+O campo id deverá estar vinculado ao usuário autenticado.
+
+9.2 learning_memory
+--------------------
+
+Campos:
+
+- id (UUID, PK, DEFAULT GEN_RANDOM_UUID())
+- user_id (UUID, FK para profiles.id, UNIQUE)
+- learning_summary (TEXT)
+- recurring_errors (JSONB, DEFAULT '[]')
+- vocabulary (JSONB, DEFAULT '[]')
+- previous_topics (TEXT[], DEFAULT '{}')
+- current_difficulties (TEXT)
+- next_learning_goal (TEXT)
+- updated_at (TIMESTAMPTZ, DEFAULT NOW())
+
+9.3 sessions
+-------------
+
+Campos:
+
+- id (UUID, PK, DEFAULT GEN_RANDOM_UUID())
+- user_id (UUID, FK para profiles.id, NOT NULL)
+- started_at (TIMESTAMPTZ, NOT NULL)
+- ended_at (TIMESTAMPTZ)
+- duration_seconds (INTEGER)
+- conversation_topic (TEXT)
+- transcript (TEXT)
+- session_summary (TEXT)
+- session_status (TEXT, CHECK IN ('active','completed','interrupted','error'), DEFAULT 'active')
+- created_at (TIMESTAMPTZ, DEFAULT NOW())
+
+Armazenar apenas conteúdo necessário para o acompanhamento pedagógico.
+
+9.4 session_feedback
+---------------------
+
+Campos:
+
+- id (UUID, PK, DEFAULT GEN_RANDOM_UUID())
+- user_id (UUID, FK para profiles.id, NOT NULL)
+- session_id (UUID, FK para sessions.id, NOT NULL)
+- original_phrase (TEXT)
+- corrected_phrase (TEXT)
+- explanation (TEXT)
+- vocabulary_items (JSONB, DEFAULT '[]')
+- competency_indicators (JSONB, DEFAULT '{}')
+- created_at (TIMESTAMPTZ, DEFAULT NOW())
+
+9.5 usage_ledger
+-----------------
+
+Campos:
+
+- id (UUID, PK, DEFAULT GEN_RANDOM_UUID())
+- user_id (UUID, FK para profiles.id, NOT NULL)
+- session_id (UUID, FK para sessions.id)
+- usage_type (TEXT, CHECK IN ('voice_session','summary_generation','memory_update'))
+- quantity (NUMERIC)
+- estimated_cost (NUMERIC)
+- created_at (TIMESTAMPTZ, DEFAULT NOW())
+
+Essa tabela será utilizada para acompanhar consumo e custos.
+
+9.6 subscriptions
+------------------
+
+Campos:
+
+- id (UUID, PK, DEFAULT GEN_RANDOM_UUID())
+- user_id (UUID, FK para profiles.id, NOT NULL)
+- plan (TEXT, CHECK IN ('free','premium'), NOT NULL)
+- status (TEXT, CHECK IN ('active','expired','cancelled','suspended'), DEFAULT 'active')
+- started_at (TIMESTAMPTZ, DEFAULT NOW())
+- expires_at (TIMESTAMPTZ)
+- payment_provider (TEXT)
+- external_subscription_id (TEXT)
+- updated_at (TIMESTAMPTZ, DEFAULT NOW())
+
+Preparar para integração futura com pagamentos.
+
+9.7 Segurança do banco
+-----------------------
+
+Implementar RLS em todas as tabelas que armazenem dados individuais.
+
+Um aluno só poderá consultar ou modificar os próprios registros.
+
+Toda operação administrativa deverá ocorrer por mecanismos seguros no backend.
+
+Criar migrations SQL versionadas.
+
+Não executar operações de banco com permissões administrativas diretamente no
+navegador.
+
+================================================================================
+10. MEMÓRIA E INTELIGÊNCIA PEDAGÓGICA
+================================================================================
+
+A memória deverá trabalhar em duas escalas.
+
+MEMÓRIA DE CURTO PRAZO:
+- Contexto da sessão atual.
+- Últimas perguntas.
+- Respostas.
+- Correções realizadas.
+- Assunto atual.
+
+MEMÓRIA DE LONGO PRAZO:
+- Perfil.
+- Objetivos.
+- Nível.
+- Dificuldades recorrentes.
+- Vocabulário aprendido.
+- Assuntos anteriores.
+- Evolução.
+
+Após cada sessão, atualizar o resumo de aprendizagem.
+
+Antes da sessão seguinte, recuperar as informações mais relevantes.
+
+Não afirmar que o sistema lembra de informações que não estejam registradas.
+
+Não confundir memória pedagógica com histórico completo de áudio.
+
+================================================================================
+11. SEGURANÇA, PRIVACIDADE E LGPD
+================================================================================
+
+A aplicação deverá considerar desde a primeira versão:
+
+- Princípios da LGPD.
+- Transparência sobre uso de IA.
+- Consentimento e finalidade de tratamento.
+- Controle de acesso.
+- Autenticação segura.
+- Isolamento de dados.
+- Proteção de credenciais.
+- Política de retenção.
+- Possibilidade de exclusão de conta e dados.
+- Proteção contra acesso indevido.
+- Controle de utilização da API.
+
+Áudio e transcrição deverão ser tratados de maneira transparente.
+
+Evitar coletar dados que não sejam necessários para o ensino.
+
+Não implementar gravação permanente de áudio como comportamento padrão.
+
+Criar avisos de privacidade e termos de uso básicos para o piloto, sujeitos a
+revisão jurídica antes de uma operação comercial ampla.
+
+================================================================================
+12. CONTROLE DE CUSTOS E MONITORAMENTO
+================================================================================
+
+O projeto possui orçamento inicial limitado.
+
+12.1 Controle de Custos
+------------------------
+
+1. Monitorar as chamadas da API.
+2. Limitar a duração das sessões.
+3. Limitar o consumo por usuário.
+4. Evitar chamadas desnecessárias.
+5. Resumir a memória.
+6. Não transmitir históricos inteiros.
+7. Implementar controle de uso no backend.
+8. Acompanhar custo estimado por sessão.
+9. Configurar alertas e limites financeiros.
+10. Permitir desativação do serviço quando atingir o limite operacional
+    definido.
+
+O modelo escolhido deverá ser reavaliado conforme os preços oficiais da API.
+
+Não estimar custos de voz como preço fixo universal por minuto sem considerar
+os tokens, a duração e a utilização efetiva.
+
+12.2 Monitoramento e Alertas
+-----------------------------
+
+Implementar desde o primeiro dia:
+
+LOGS ESTRUTURADOS:
+- Logs de erros com contexto completo
+- Logs de uso de API (chamadas, duração, custo estimado)
+- Logs de autenticação e segurança
+- Logs de performance (tempo de resposta)
+
+MÉTRICAS ESSENCIAIS:
+- Número de sessões ativas
+- Duração média de sessão
+- Taxa de erro de conexão
+- Consumo de API por usuário
+- Custo estimado acumulado
+
+ALERTAS CONFIGURÁVEIS:
+- Erro crítico na integração de voz
+- Custo diário ultrapassando limite definido
+- Taxa de erro acima de 5%
+- Tempo de resposta acima de 3 segundos
+- Falha no Supabase ou OpenAI
+
+FERRAMENTAS SUGERIDAS:
+- Supabase Logs (nativo)
+- Console.log estruturado para desenvolvimento
+- Monitoramento básico de erros no frontend
+- Dashboard simples de métricas (opcional no MVP)
+
+12.3 Limites de Gastos Diários
+-------------------------------
+
+Definir limites operacionais:
+
+- Dia 1-3 (Desenvolvimento): R$ 50/dia máximo
+- Dia 4-6 (Testes): R$ 100/dia máximo
+- Dia 7 (Publicação): R$ 150/dia máximo
+- Pós-lançamento (piloto): R$ 200/dia máximo
+
+Implementar verificação de limite antes de cada chamada à API.
+
+================================================================================
+13. PLANO DE CONTINGÊNCIA
+================================================================================
+
+13.1 Falha na Integração de Voz
+--------------------------------
+
+Cenário: WebRTC ou OpenAI Realtime API não funciona conforme esperado.
+
+Ações:
+1. Testar integração no Dia 2 (não deixar para o final)
+2. Documentar limitações encontradas
+3. Implementar versão simplificada se necessário:
+   - Apenas transcrição de texto
+   - Áudio gravado e processado em lotes
+   - Interface de chat como fallback
+4. Comunicar claramente ao usuário sobre limitações
+5. Priorizar funcionalidade básica sobre refinamentos
+
+Critério de decisão: Se após 8 horas de tentativas a integração completa não
+funcionar, implementar versão simplificada.
+
+13.2 Custos Excedentes
+-----------------------
+
+Cenário: Custos de API ultrapassam orçamento previsto.
+
+Ações:
+1. Monitorar custos diariamente
+2. Implementar limites rígidos no backend
+3. Reduzir duração máxima de sessão
+4. Limitar número de sessões por usuário
+5. Desativar funcionalidades não essenciais
+6. Comunicar ao usuário sobre limitações temporárias
+
+Limite de emergência: R$ 1.500 total. Ao atingir 80% (R$ 1.200), acionar modo
+de economia.
+
+13.3 Problemas de Performance
+------------------------------
+
+Cenário: Latência alta ou instabilidade na conexão.
+
+Ações:
+1. Implementar indicadores claros de status de conexão
+2. Permitir reconexão automática
+3. Salvar progresso da sessão localmente
+4. Fornecer mensagens de erro claras
+5. Permitir continuar sessão interrompida
+
+13.4 Indisponibilidade de Serviços
+-----------------------------------
+
+Cenário: Supabase ou OpenAI ficam indisponíveis.
+
+Ações:
+1. Implementar verificação de saúde dos serviços
+2. Exibir mensagem clara ao usuário sobre indisponibilidade
+3. Permitir agendamento de sessão para depois
+4. Não perder dados do usuário
+5. Ter plano de comunicação para usuários afetados
+
+Contatos de emergência:
+- Status OpenAI: status.openai.com
+- Status Supabase: status.supabase.com
+- Suporte OpenAI: platform.openai.com/support
+- Suporte Supabase: support.supabase.com
+
+13.5 Problemas de Segurança
+----------------------------
+
+Cenário: Vazamento de dados ou acesso não autorizado.
+
+Ações:
+1. Desativar imediatamente o serviço afetado
+2. Rotacionar credenciais comprometidas
+3. Notificar usuários afetados (se aplicável)
+4. Documentar incidente
+5. Corrigir vulnerabilidade antes de reativar
+
+Prioridade absoluta: Segurança > Funcionalidade > Prazo
+
+================================================================================
+14. MÉTRICAS DE SUCESSO
+================================================================================
+
+14.1 Métricas de Produto (MVP)
+-------------------------------
+
+FUNCIONALIDADE CRÍTICA:
+- Conversação por voz funcionando em pelo menos 3 navegadores diferentes
+- Latência média de resposta < 3 segundos
+- Taxa de sucesso de conexão > 95%
+- Duração média de sessão > 2 minutos (Free) / > 5 minutos (Premium)
+
+ENGAJAMENTO:
+- Pelo menos 5 usuários completam onboarding
+- Pelo menos 3 usuários realizam primeira sessão completa
+- Taxa de retorno de 40% (usuários que voltam no dia seguinte)
+- Média de 2 sessões por usuário ativo na primeira semana
+
+QUALIDADE PEDAGÓGICA:
+- Tutor corrige pelo menos 1 erro por sessão
+- Memória funciona (tutor referencia sessão anterior)
+- Usuários relatam experiência positiva (feedback qualitativo)
+
+TÉCNICO:
+- Zero erros críticos em produção
+- Tempo de carregamento inicial < 3 segundos
+- Aplicação responsiva em mobile e desktop
+- Todos os dados protegidos por RLS
+
+14.2 Métricas de Negócio (Pós-MVP)
+------------------------------------
+
+Acompanhar após lançamento:
+- Número de usuários ativos diários (DAU)
+- Número de usuários ativos semanais (WAU)
+- Taxa de conversão Free para Premium
+- Custo por sessão
+- Receita mensal recorrente (MRR)
+- Net Promoter Score (NPS)
+
+14.3 Critérios de Go/No-Go para Lançamento
+--------------------------------------------
+
+LANÇAR se:
+- Todos os critérios de funcionalidade crítica atendidos
+- Zero vulnerabilidades de segurança críticas
+- Custos dentro do orçamento previsto
+- Pelo menos 3 testes de usuário positivos
+
+NÃO LANÇAR se:
+- Conversação por voz não funciona consistentemente
+- Problemas de segurança não resolvidos
+- Custos projetados ultrapassam orçamento em >50%
+- Feedback de usuários predominantemente negativo
+
+================================================================================
+15. BACKLOG — FORA DO MVP
+================================================================================
+
+Não desenvolver durante a primeira semana:
+
+- Outros idiomas.
+- Aplicativos nativos Android e iOS.
+- Integração com WhatsApp.
+- Integração com GitHub.
+- Integração com Slack.
+- Simulação avançada de entrevistas com vagas reais.
+- Painel corporativo.
+- Gamificação avançada.
+- Certificação.
+- Marketplace de tutores.
+- Vários avatares com personalidades independentes.
+- Sistemas complexos de análise de pronúncia.
+- Comunidade de alunos.
+- Integração com calendários externos.
+- Sistema de notificações push.
+- Exportação de relatórios em PDF.
+
+A arquitetura deverá permitir expansão futura, mas não implementar esses
+recursos agora.
+
+================================================================================
+16. CRONOGRAMA DE DESENVOLVIMENTO
+================================================================================
+
+Prazo: sete dias.
+
+DIA 1 — FUNDAÇÃO E AUTENTICAÇÃO
+--------------------------------
+
+Objetivo: Base funcional com autenticação funcionando.
+
+Tarefas:
+[ ] Criar projeto React + Vite + TypeScript
+[ ] Configurar Tailwind CSS
+[ ] Configurar Supabase (projeto, autenticação, banco)
+[ ] Criar estrutura de pastas organizada
+[ ] Implementar página de apresentação
+[ ] Implementar cadastro de usuário
+[ ] Implementar login
+[ ] Implementar recuperação de senha
+[ ] Implementar logout
+[ ] Proteger rotas privadas
+[ ] Criar migrations SQL iniciais
+
+Checklist de Validação:
+[ ] Usuário consegue criar conta
+[ ] Usuário consegue fazer login
+[ ] Usuário consegue recuperar senha
+[ ] Rotas privadas protegidas
+[ ] Banco de dados criado com tabelas básicas
+[ ] RLS configurado nas tabelas
+
+Orçamento estimado: R$ 0 (configuração inicial)
+
+DIA 2 — INTEGRAÇÃO DE VOZ (CRÍTICO)
+-------------------------------------
+
+Objetivo: Conversação por voz funcionando em condições reais.
+
+Tarefas:
+[ ] Configurar conta OpenAI e obter chaves
+[ ] Implementar endpoint para credenciais temporárias
+[ ] Implementar WebRTC no frontend
+[ ] Integrar microfone do navegador
+[ ] Testar comunicação bidirecional
+[ ] Implementar indicadores de estado (escuta, processando, falando)
+[ ] Implementar detecção de encerramento de fala
+[ ] Implementar suporte a interrupções
+[ ] Implementar botão de encerrar conversa
+[ ] Tratar erros de conexão
+[ ] Testar em Chrome, Firefox e Safari
+
+Checklist de Validação:
+[ ] Microfone captura áudio corretamente
+[ ] Áudio é enviado à OpenAI
+[ ] Resposta em áudio é reproduzida
+[ ] Latência aceitável (< 3s)
+[ ] Interrupções funcionam
+[ ] Funciona em pelo menos 2 navegadores
+[ ] Tratamento de erros adequado
+
+Orçamento estimado: R$ 20-50 (testes de API)
+
+PONTO CRÍTICO: Se a integração não funcionar até o final do dia, acionar plano
+de contingência 13.1.
+
+DIA 3 — TUTOR E PERSONALIDADE
+-------------------------------
+
+Objetivo: Alex com personalidade definida e comportamento pedagógico.
+
+Tarefas:
+[ ] Criar system prompt do tutor Alex
+[ ] Implementar personalização baseada no perfil
+[ ] Configurar cenários de conversação
+[ ] Implementar adaptação ao nível do aluno
+[ ] Implementar correção inteligente
+[ ] Testar naturalidade das respostas
+[ ] Ajustar prompts para evitar comportamentos indesejados
+[ ] Implementar explicação em português quando necessário
+[ ] Testar diferentes níveis de inglês
+
+Checklist de Validação:
+[ ] Tutor se apresenta como Alex
+[ ] Tutor adapta linguagem ao nível do aluno
+[ ] Tutor faz perguntas contextuais
+[ ] Tutor corrige erros de forma construtiva
+[ ] Tutor não repete frases excessivamente
+[ ] Tutor demonstra personalidade consistente
+[ ] Respostas soam naturais
+
+Orçamento estimado: R$ 30-60 (testes de API)
+
+DIA 4 — MEMÓRIA E HISTÓRICO
+-----------------------------
+
+Objetivo: Sistema de memória funcionando entre sessões.
+
+Tarefas:
+[ ] Implementar onboarding completo
+[ ] Implementar registro de sessões
+[ ] Implementar transcrição de conversas
+[ ] Implementar geração de resumo automático
+[ ] Implementar registro de erros e correções
+[ ] Implementar extração de vocabulário aprendido
+[ ] Implementar recuperação de memória antes de nova sessão
+[ ] Implementar continuidade contextual
+[ ] Testar memória entre sessões
+[ ] Otimizar tamanho do contexto enviado à API
+
+Checklist de Validação:
+[ ] Sessão é registrada corretamente
+[ ] Transcrição é salva
+[ ] Resumo é gerado automaticamente
+[ ] Erros são identificados e registrados
+[ ] Vocabulário é extraído
+[ ] Próxima sessão recupera contexto
+[ ] Tutor referencia sessão anterior
+[ ] Memória não cresce indefinidamente
+
+Orçamento estimado: R$ 40-80 (testes de API)
+
+DIA 5 — DASHBOARD, RELATÓRIOS E PLANOS
+----------------------------------------
+
+Objetivo: Interface completa com dashboard e controle de planos.
+
+Tarefas:
+[ ] Criar dashboard do aluno
+[ ] Implementar relatório de sessão
+[ ] Implementar histórico de sessões
+[ ] Implementar página de perfil e configurações
+[ ] Implementar controle de planos (Free/Premium)
+[ ] Implementar limite de uso por plano
+[ ] Implementar contador de minutos disponíveis
+[ ] Implementar ativação administrativa de Premium
+[ ] Preparar estrutura para integração de pagamentos
+[ ] Implementar tema claro/escuro
+
+Checklist de Validação:
+[ ] Dashboard exibe informações corretas
+[ ] Relatório é gerado após sessão
+[ ] Histórico lista sessões anteriores
+[ ] Perfil pode ser editado
+[ ] Plano Free limita uso corretamente
+[ ] Plano Premium remove limitações
+[ ] Minutos são descontados corretamente
+[ ] Tema claro/escuro funciona
+
+Orçamento estimado: R$ 10-20 (testes menores)
+
+DIA 6 — TESTES INTEGRADOS E CORREÇÕES
+---------------------------------------
+
+Objetivo: Testar tudo em condições reais e corrigir problemas.
+
+Tarefas:
+[ ] Testar fluxo completo (cadastro > sessão > relatório)
+[ ] Testar em diferentes dispositivos (desktop, mobile, tablet)
+[ ] Testar em diferentes navegadores
+[ ] Testar com diferentes níveis de inglês
+[ ] Testar cenários de erro (sem internet, microfone negado, etc.)
+[ ] Testar limites de uso (Free atingindo limite)
+[ ] Testar memória entre múltiplas sessões
+[ ] Testar segurança (tentar acessar dados de outro usuário)
+[ ] Corrigir bugs encontrados
+[ ] Otimizar performance
+[ ] Melhorar mensagens de erro
+[ ] Documentar limitações conhecidas
+
+Checklist de Validação:
+[ ] Fluxo completo funciona sem erros críticos
+[ ] Funciona em pelo menos 3 configurações diferentes
+[ ] Tratamento de erros adequado
+[ ] Limites de uso funcionam
+[ ] Segurança validada (RLS funcionando)
+[ ] Performance aceitável
+[ ] Mensagens de erro claras
+
+Orçamento estimado: R$ 50-100 (testes extensivos)
+
+DIA 7 — PUBLICAÇÃO E DOCUMENTAÇÃO
+-----------------------------------
+
+Objetivo: Publicar aplicação e preparar para usuários piloto.
+
+Tarefas:
+[ ] Configurar ambiente de produção
+[ ] Configurar variáveis de ambiente
+[ ] Publicar frontend no Cloudflare Pages
+[ ] Configurar domínio (opcional)
+[ ] Criar .env.example
+[ ] Escrever documentação de instalação
+[ ] Escrever manual de configuração
+[ ] Escrever instruções de publicação
+[ ] Criar relatório de testes
+[ ] Listar limitações conhecidas
+[ ] Preparar plano de comunicação para usuários piloto
+[ ] Executar testes finais em produção
+[ ] Configurar monitoramento básico
+[ ] Definir procedimento de suporte inicial
+
+Checklist de Validação:
+[ ] Aplicação acessível por link público
+[ ] Todas as funcionalidades críticas funcionando em produção
+[ ] Documentação completa
+[ ] Variáveis de ambiente configuradas
+[ ] Monitoramento ativo
+[ ] Plano de suporte definido
+[ ] Pronto para receber usuários piloto
+
+Orçamento estimado: R$ 0-50 (dependendo de domínio)
+
+================================================================================
+17. CRITÉRIOS DE ACEITAÇÃO
+================================================================================
+
+A entrega somente será considerada um MVP funcional quando os seguintes
+critérios forem atendidos:
+
+1. Cadastro e login funcionais.
+2. Perfil individual persistente.
+3. Onboarding funcional (mínimo ou completo).
+4. Tutor personalizado com personalidade Alex.
+5. Conversação bidirecional por voz funcionando.
+6. Respostas faladas pelo tutor em tempo real.
+7. Tratamento de interrupções básicas.
+8. Contexto mantido durante a conversa.
+9. Registro de transcrição quando disponível.
+10. Histórico persistente de sessões.
+11. Memória entre sessões (tutor referencia sessão anterior).
+12. Feedback pedagógico (correções registradas).
+13. Controle de minutos por plano.
+14. Limite gratuito funcional (bloqueia após limite).
+15. Plano Premium reconhecido pelo backend.
+16. Segurança dos dados individuais (RLS funcionando).
+17. Chaves secretas protegidas (não expostas no frontend).
+18. Interface responsiva (funciona em mobile e desktop).
+19. Publicação acessível por link público.
+20. Documentação de configuração e execução completa.
+
+Criar testes para cada módulo.
+
+Quando algum item não puder ser concluído, informar claramente o motivo e
+entregar o restante funcional, sem declarar sucesso falso.
+
+================================================================================
+18. DOCUMENTAÇÃO E ENTREGÁVEIS
+================================================================================
+
+Ao concluir, entregar:
+
+1. Código-fonte completo e organizado.
+2. Estrutura de pastas documentada.
+3. Arquivos de configuração (.env.example, tsconfig.json, etc.).
+4. Banco de dados e migrations SQL versionadas.
+5. Políticas RLS implementadas e testadas.
+6. Integrações de API documentadas.
+7. Arquivo .env.example sem credenciais reais.
+8. Documentação de instalação (README.md).
+9. Manual de configuração detalhado.
+10. Instruções de publicação passo a passo.
+11. Relatório de testes executados.
+12. Lista de limitações conhecidas.
+13. Endereço da aplicação publicada.
+14. Guia de contribuição (opcional).
+15. Plano de suporte inicial para usuários piloto.
+
+A documentação deverá explicar como outra pessoa poderá continuar o
+desenvolvimento.
+
+================================================================================
+19. PLANO DE COMUNICAÇÃO COM USUÁRIOS PILOTO
+================================================================================
+
+19.1 Seleção de Usuários
+-------------------------
+
+Perfil ideal:
+- Desenvolvedor ou profissional de TI brasileiro
+- Nível de inglês intermediário (B1-B2)
+- Interesse em trabalhar internacionalmente
+- Disponível para testar e dar feedback
+- Confortável com tecnologia
+
+Número alvo: 5-10 usuários piloto
+
+19.2 Canais de Comunicação
+---------------------------
+
+Primário:
+- Grupo no WhatsApp ou Telegram
+- E-mail para comunicações oficiais
+- Formulário de feedback estruturado
+
+Secundário:
+- Sessão de onboarding por vídeo (opcional)
+- Documentação de autoatendimento
+
+19.3 Coleta de Feedback
+------------------------
+
+Métodos:
+
+1. Formulário pós-sessão (automático)
+   - Nota de 1-5 para experiência geral
+   - O que funcionou bem
+   - O que pode melhorar
+   - Sugestões
+
+2. Entrevista qualitativa (após 3-5 dias de uso)
+   - Experiência geral
+   - Qualidade do tutor
+   - Utilidade para aprendizado
+   - Problemas encontrados
+   - Recomendações
+
+3. Métricas de uso (automático)
+   - Frequência de uso
+   - Duração das sessões
+   - Taxa de conclusão
+   - Funcionalidades mais utilizadas
+
+19.4 Iteração Rápida
+---------------------
+
+Processo:
+1. Coletar feedback diariamente
+2. Priorizar problemas críticos (bloqueantes)
+3. Corrigir bugs imediatamente
+4. Implementar melhorias sugeridas (se viáveis)
+5. Comunicar mudanças aos usuários
+6. Repetir ciclo
+
+Ciclo de iteração: 24-48 horas para correções críticas
+
+19.5 Critérios de Sucesso do Piloto
+-------------------------------------
+
+Mínimo aceitável:
+- 60% dos usuários completam pelo menos 3 sessões
+- Nota média de satisfação > 3.5/5
+- Zero bugs críticos não resolvidos
+- Pelo menos 3 usuários recomendariam o produto
+
+Ideal:
+- 80% dos usuários completam pelo menos 5 sessões
+- Nota média de satisfação > 4/5
+- Usuários solicitam continuar usando
+- Feedback qualitativo positivo sobre tutor e memória
+
+================================================================================
+20. PROCEDIMENTOS OPERACIONAIS
+================================================================================
+
+20.1 Monitoramento Diário
+--------------------------
+
+Verificar diariamente:
+[ ] Logs de erros (Supabase e frontend)
+[ ] Consumo de API OpenAI
+[ ] Custo acumulado
+[ ] Número de sessões ativas
+[ ] Feedback de usuários
+[ ] Status dos serviços (Supabase, OpenAI)
+
+Ações se problemas detectados:
+1. Identificar causa raiz
+2. Corrigir se possível
+3. Comunicar usuários afetados
+4. Documentar incidente
+5. Implementar prevenção
+
+20.2 Procedimento de Emergência
+--------------------------------
+
+Se aplicação cair:
+1. Verificar status Supabase e OpenAI
+2. Verificar logs de erro
+3. Tentar reiniciar serviços se possível
+4. Comunicar usuários via grupo
+5. Estimar tempo de resolução
+6. Documentar incidente
+
+Se custos ultrapassarem limite:
+1. Desativar funcionalidades não essenciais
+2. Reduzir limites de uso
+3. Comunicar usuários
+4. Revisar arquitetura para otimização
+5. Considerar upgrade de plano ou mudança de provider
+
+Se problema de segurança:
+1. Desativar serviço afetado imediatamente
+2. Rotacionar credenciais
+3. Investigar causa
+4. Corrigir vulnerabilidade
+5. Notificar usuários afetados (se aplicável)
+6. Documentar incidente
+7. Revisar políticas de segurança
+
+20.3 Backup e Recuperação
+--------------------------
+
+Backup automático:
+- Supabase realiza backup automático do banco de dados
+- Código versionado no Git
+- Configurações documentadas
+
+Recuperação:
+- Restaurar banco de dados via Supabase Dashboard
+- Reimplantar aplicação via Cloudflare Pages
+- Restaurar variáveis de ambiente
+
+Frequência de teste: Testar recuperação uma vez por semana (pós-lançamento)
+
+20.4 Rollback
+--------------
+
+Quando fazer rollback:
+- Bug crítico em produção
+- Problema de segurança
+- Degradação significativa de performance
+- Feedback negativo massivo de usuários
+
+Como fazer rollback:
+1. Identificar versão estável anterior no Git
+2. Reverter deploy no Cloudflare Pages
+3. Verificar se banco de dados é compatível
+4. Testar funcionalidade crítica
+5. Comunicar usuários
+6. Investigar causa do problema
+
+================================================================================
+21. MÉTODO DE TRABALHO DA IA DESENVOLVEDORA
+================================================================================
+
+Trabalhe de maneira incremental e disciplinada.
+
+ETAPA 1:
+Analise os requisitos e o ambiente.
+
+ETAPA 2:
+Defina a estrutura de arquivos e pastas.
+
+ETAPA 3:
+Implemente a fundação (Dia 1).
+
+ETAPA 4:
+Teste a fundação com checklist de validação.
+
+ETAPA 5:
+Implemente integração de voz (Dia 2 - CRÍTICO).
+
+ETAPA 6:
+Teste a voz em condições reais com checklist.
+
+ETAPA 7:
+Implemente personalidade e memória (Dias 3-4).
+
+ETAPA 8:
+Implemente aprendizagem e planos (Dia 5).
+
+ETAPA 9:
+Implemente segurança e monitoramento (Dia 6).
+
+ETAPA 10:
+Faça testes integrados com checklist completo.
+
+ETAPA 11:
+Prepare publicação (Dia 7).
+
+ETAPA 12:
+Entregue documentação completa.
+
+REGRAS IMPORTANTES:
+
+- Não gere todos os arquivos de uma vez sem verificar consistência.
+- Não deixe erros de TypeScript sem resolver.
+- Não ignore erros do console.
+- Não invente resultados de testes.
+- Não utilize dados fictícios na produção.
+- Não substitua integrações reais por simulações.
+- Não altere a arquitetura sem justificativa técnica.
+- Evite dependências excessivas.
+- Utilize componentes reutilizáveis.
+- Organize o código por responsabilidade.
+- Documente decisões importantes.
+- Faça commits ou checkpoints de desenvolvimento quando possível.
+- Informe claramente o que foi implementado e o que ainda depende do usuário.
+- Quando faltar uma credencial, continue desenvolvendo as partes independentes
+  e explique como configurá-la.
+- Teste cada funcionalidade antes de prosseguir.
+- Valide com checklist antes de considerar tarefa concluída.
+- Monitore custos diariamente.
+- Documente limitações e problemas encontrados.
+
+Se encontrar alguma dificuldade, procure uma solução tecnicamente adequada e
+compatível com o prazo antes de propor alterações no escopo.
+
+================================================================================
+22. RESULTADO ESPERADO
+================================================================================
+
+Entregar um produto chamado DevTalk AI que permita a um usuário:
+
+1. Entrar na plataforma.
+2. Criar seu perfil.
+3. Personalizar o tutor Alex.
+4. Iniciar uma conversa em inglês.
+5. Falar naturalmente pelo microfone.
+6. Receber respostas faladas em tempo real.
+7. Praticar situações profissionais.
+8. Receber correções.
+9. Encerrar sua sessão.
+10. Consultar o que aprendeu.
+11. Voltar em outro dia.
+12. Encontrar um tutor que utiliza as informações de suas experiências
+    anteriores.
+
+A experiência deverá demonstrar continuidade, personalização e naturalidade.
+
+O projeto deverá ser simples na utilização e sólido na implementação.
+
+PRIORIDADE ABSOLUTA:
+
+Construir um tutor de idiomas que realmente converse, ensine, personalize e
+mantenha memória individual.
+
+Não priorizar quantidade de telas ou funcionalidades secundárias em detrimento
+da qualidade da conversação.
+
+================================================================================
+23. COMANDO FINAL DE EXECUÇÃO
+================================================================================
+
+Com base em toda esta especificação, inicie o desenvolvimento do DevTalk AI.
+
+Não responda apenas com outro planejamento.
+
+Comece analisando o ambiente, identificando os recursos disponíveis e
+estruturando o repositório.
+
+Em seguida, desenvolva os módulos na ordem de prioridade estabelecida.
+
+Sempre apresente um resumo das entregas realizadas, testes executados, falhas
+encontradas e próximos passos.
+
+O resultado deverá ser um MVP real, funcional, organizado e publicável.
+
+CHECKLIST FINAL ANTES DE CONSIDERAR CONCLUÍDO:
+
+[ ] Todos os 20 critérios de aceitação atendidos
+[ ] Todos os checklists de validação dos 7 dias concluídos
+[ ] Documentação completa entregue
+[ ] Aplicação publicada e acessível
+[ ] Monitoramento configurado
+[ ] Plano de contingência testado
+[ ] Limites de custo configurados
+[ ] Plano de comunicação com usuários piloto definido
+[ ] Procedimentos operacionais documentados
+[ ] Relatório de testes finalizado
+
+Data de referência do projeto: 2 de dezembro de 2026.
+Prazo-alvo: 9 de dezembro de 2026.
+Orçamento máximo inicial: R$ 1.500.
+
+================================================================================
+APÊNDICE A: RESUMO DAS MELHORIAS NA VERSÃO 2.0
+================================================================================
+
+Principais Otimizações Implementadas:
+
+1. Plano de Contingência Completo (Seção 13)
+   - Procedimentos para falhas de integração
+   - Limites de gastos emergenciais
+   - Contatos de suporte das APIs
+   - Critérios de decisão claros
+
+2. Métricas de Sucesso Definidas (Seção 14)
+   - KPIs de produto mensuráveis
+   - Métricas de negócio para pós-MVP
+   - Critérios de Go/No-Go para lançamento
+
+3. Monitoramento e Alertas (Seção 12.2)
+   - Logs estruturados
+   - Métricas essenciais
+   - Alertas configuráveis
+   - Limites de gastos diários
+
+4. Cronograma com Checklists (Seção 16)
+   - Tarefas detalhadas por dia
+   - Checklists de validação específicos
+   - Orçamento estimado por dia
+   - Identificação de pontos críticos
+
+5. Plano de Comunicação com Usuários (Seção 19)
+   - Seleção de usuários piloto
+   - Canais de comunicação
+   - Métodos de coleta de feedback
+   - Processo de iteração rápida
+
+6. Procedimentos Operacionais (Seção 20)
+   - Monitoramento diário
+   - Procedimentos de emergência
+   - Backup e recuperação
+   - Rollback
+
+7. Onboarding Otimizado (Módulo 02)
+   - Permitir onboarding mínimo
+   - Opção de completar perfil depois
+   - Reduzir atrito inicial
+
+8. Princípio de Decisão (Seção 1)
+   - Prioridade clara em caso de conflitos
+   - Segurança > Funcionalidade > Prazo
+
+9. Checklist Final (Seção 23)
+   - Validação completa antes de considerar concluído
+   - Todos os aspectos críticos verificados
+
+10. Controle de Custos Reforçado (Seção 12)
+    - Limites diários específicos
+    - Monitoramento contínuo
+    - Modo de economia automático
+
+Benefícios das Otimizações:
+
+- Maior probabilidade de sucesso dentro do prazo
+- Redução de riscos com planos de contingência
+- Melhor controle de custos e qualidade
+- Processo mais estruturado com checklists
+- Comunicação clara com usuários piloto
+- Operação mais segura com procedimentos definidos
+- Decisões mais rápidas com critérios claros
+
+A versão 2.0 mantém o escopo original do MVP, mas adiciona elementos críticos
+para aumentar a probabilidade de entrega bem-sucedida dentro do prazo e
+orçamento.
+
+================================================================================
+APÊNDICE B: ESTRUTURA DE PASTAS SUGERIDA
+================================================================================
+
+devtalk-ai/
+├── src/
+│   ├── components/
+│   │   ├── ui/
+│   │   │   ├── Button.tsx
+│   │   │   ├── Input.tsx
+│   │   │   ├── Card.tsx
+│   │   │   ├── Modal.tsx
+│   │   │   ├── Spinner.tsx
+│   │   │   └── Badge.tsx
+│   │   ├── auth/
+│   │   │   ├── LoginForm.tsx
+│   │   │   ├── RegisterForm.tsx
+│   │   │   └── ForgotPasswordForm.tsx
+│   │   ├── onboarding/
+│   │   │   ├── OnboardingWizard.tsx
+│   │   │   └── OnboardingStep.tsx
+│   │   ├── dashboard/
+│   │   │   ├── DashboardHeader.tsx
+│   │   │   ├── StatsCard.tsx
+│   │   │   └── ActivityList.tsx
+│   │   ├── conversation/
+│   │   │   ├── ConversationRoom.tsx
+│   │   │   ├── MicButton.tsx
+│   │   │   ├── AudioIndicator.tsx
+│   │   │   ├── TranscriptionPanel.tsx
+│   │   │   └── SessionTimer.tsx
+│   │   ├── report/
+│   │   │   ├── SessionReport.tsx
+│   │   │   ├── CorrectionCard.tsx
+│   │   │   └── VocabularyList.tsx
+│   │   └── layout/
+│   │       ├── Header.tsx
+│   │       ├── Sidebar.tsx
+│   │       └── Footer.tsx
+│   ├── pages/
+│   │   ├── Landing.tsx
+│   │   ├── Auth.tsx
+│   │   ├── Onboarding.tsx
+│   │   ├── Dashboard.tsx
+│   │   ├── Conversation.tsx
+│   │   ├── Report.tsx
+│   │   ├── History.tsx
+│   │   ├── Profile.tsx
+│   │   └── Plan.tsx
+│   ├── hooks/
+│   │   ├── useAuth.ts
+│   │   ├── useConversation.ts
+│   │   ├── useAudio.ts
+│   │   ├── useSession.ts
+│   │   └── usePlan.ts
+│   ├── services/
+│   │   ├── supabase.ts
+│   │   ├── openai.ts
+│   │   ├── auth.ts
+│   │   ├── session.ts
+│   │   ├── memory.ts
+│   │   └── usage.ts
+│   ├── types/
+│   │   ├── auth.ts
+│   │   ├── session.ts
+│   │   ├── profile.ts
+│   │   ├── conversation.ts
+│   │   └── plan.ts
+│   ├── utils/
+│   │   ├── constants.ts
+│   │   ├── helpers.ts
+│   │   └── validators.ts
+│   ├── contexts/
+│   │   ├── AuthContext.tsx
+│   │   ├── ThemeContext.tsx
+│   │   └── PlanContext.tsx
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+├── supabase/
+│   ├── migrations/
+│   │   ├── 001_create_profiles.sql
+│   │   ├── 002_create_learning_memory.sql
+│   │   ├── 003_create_sessions.sql
+│   │   ├── 004_create_session_feedback.sql
+│   │   ├── 005_create_usage_ledger.sql
+│   │   ├── 006_create_subscriptions.sql
+│   │   └── 007_create_rls_policies.sql
+│   └── functions/
+│       ├── get-rtc-token/
+│       │   └── index.ts
+│       ├── generate-summary/
+│       │   └── index.ts
+│       ├── update-memory/
+│       │   └── index.ts
+│       └── check-usage-limit/
+│           └── index.ts
+├── public/
+│   ├── favicon.ico
+│   └── assets/
+├── .env.example
+├── .gitignore
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+├── tailwind.config.js
+├── postcss.config.js
+├── README.md
+├── DOCUMENTATION.md
+└── DEPLOYMENT.md
+
+================================================================================
+APÊNDICE C: VARIÁVEIS DE AMBIENTE NECESSÁRIAS
+================================================================================
+
+Arquivo .env.example:
+
+# Supabase
+VITE_SUPABASE_URL=sua_url_do_projeto_supabase
+VITE_SUPABASE_ANON_KEY=sua_chave_anon_do_supabase
+
+# OpenAI (NUNCA expor no frontend)
+# Estas variáveis devem estar APENAS no Supabase Edge Functions
+# OPENAI_API_KEY=sk-...
+# OPENAI_REALTIME_MODEL=gpt-realtime-2.1-mini
+
+# Aplicação
+VITE_APP_URL=http://localhost:5173
+VITE_APP_ENV=development
+
+# Limites (configuráveis)
+VITE_FREE_SESSION_LIMIT=2
+VITE_FREE_SESSION_DURATION=180
+VITE_PREMIUM_SESSION_DURATION=600
+
+================================================================================
+APÊNDICE D: CHECKLIST DE SEGURANÇA
+================================================================================
+
+Antes de publicar, verificar:
+
+[ ] Nenhuma chave secreta no código frontend
+[ ] RLS habilitado em todas as tabelas
+[ ] Políticas RLS testadas (usuário A não acessa dados do usuário B)
+[ ] HTTPS obrigatório em produção
+[ ] Validação de entrada em todos os formulários
+[ ] Rate limiting nas Edge Functions
+[ ] Variáveis de ambiente configuradas corretamente
+[ ] .env não está no controle de versão
+[ ] CORS configurado corretamente
+[ ] Tokens de autenticação com expiração adequada
+[ ] Logs não contêm dados sensíveis
+[ ] Backup do banco de dados configurado
+
+================================================================================
+APÊNDICE E: CONTATOS E RECURSOS
+================================================================================
+
+Documentação:
+- OpenAI Realtime API: https://platform.openai.com/docs/guides/realtime
+- Supabase: https://supabase.com/docs
+- Cloudflare Pages: https://developers.cloudflare.com/pages/
+- WebRTC: https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API
+- React: https://react.dev
+- Vite: https://vitejs.dev
+- Tailwind CSS: https://tailwindcss.com
+
+Status dos serviços:
+- OpenAI: https://status.openai.com
+- Supabase: https://status.supabase.com
+- Cloudflare: https://www.cloudflarestatus.com
+
+Suporte:
+- OpenAI: https://platform.openai.com/support
+- Supabase: https://supabase.com/support
+- Cloudflare: https://www.cloudflare.com/support
+
+================================================================================
+FIM DO DOCUMENTO MESTRE — VERSÃO 2.0 OTIMIZADA
+================================================================================
+
+Documento gerado em: 03 de dezembro de 2026
+Próxima revisão: Após conclusão do MVP (9 de dezembro de 2026)
+Responsável: Equipe de desenvolvimento DevTalk AI
+Status: Aprovado para início de desenvolvimento
+
+================================================================================
+</parameter>
+</invoke>
+</function_calls>
+
+<function_calls>
+<invoke name="fsWrite">
+<parameter name="path">DEVTALK_AI_DOCUMENTO_MESTRE_v2.0.txt</parameter>
+<parameter name="content">================================================================================
+DOCUMENTO MESTRE DE DESENVOLVIMENTO
+DEVTALK AI — TUTOR INTELIGENTE DE IDIOMAS
+================================================================================
+
+Versão: 2.0 (Otimizada)
+Tipo: Especificação funcional e técnica de desenvolvimento
+Categoria: EdTech / Inteligência Artificial / SaaS
+Produto: Tutor particular de idiomas com IA
+Idioma inicial: Inglês
+Público inicial: Profissionais brasileiros de Tecnologia da Informação
+Prazo-alvo do MVP: 7 dias
+Orçamento inicial: R$ 500 a R$ 1.500
+Modelo comercial: Freemium + assinatura Premium
+Desenvolvimento: Assistido por inteligência artificial
+Data de início: 2 de dezembro de 2026
+Data-alvo de entrega: 9 de dezembro de 2026
+
+================================================================================
+1. INSTRUÇÃO PRINCIPAL À IA DESENVOLVEDORA
+================================================================================
+
+Atue simultaneamente como:
+
+- Arquiteto de Software Sênior.
+- Engenheiro Full Stack.
+- Especialista em Inteligência Artificial.
+- Especialista em agentes conversacionais.
+- Desenvolvedor de aplicações SaaS.
+- Especialista em UX/UI.
+- Engenheiro de integração de APIs.
+- Especialista em segurança de aplicações.
+- Engenheiro de confiabilidade (SRE).
+
+Sua missão é PROJETAR, DESENVOLVER, TESTAR E ENTREGAR um MVP funcional de uma
+plataforma de ensino de idiomas por inteligência artificial.
+
+Não se limite a produzir documentos, sugestões, exemplos de código ou
+protótipos visuais.
+
+O objetivo é desenvolver uma aplicação funcional, organizada, responsiva e
+preparada para publicação.
+
+Você deverá trabalhar diretamente no ambiente de desenvolvimento disponível,
+criar os arquivos necessários, estruturar o banco de dados, implementar as
+integrações e testar os recursos.
+
+REGRA FUNDAMENTAL:
+
+Não apresente uma funcionalidade como concluída se ela estiver apenas
+representada visualmente.
+
+Todos os botões, formulários, controles, integrações e funcionalidades deverão
+realizar suas respectivas operações.
+
+Quando uma integração depender de credenciais que ainda não foram fornecidas,
+desenvolva a integração real, documente as variáveis necessárias e solicite a
+configuração pelo usuário. Não simule seu funcionamento.
+
+Antes de iniciar a implementação, examine o ambiente e os arquivos existentes.
+Preserve os trabalhos úteis e não sobrescreva funcionalidades sem necessidade.
+
+O prazo é de sete dias. Portanto, priorize o escopo obrigatório e não
+desenvolva recursos que não sejam necessários ao primeiro lançamento.
+
+PRINCÍPIO DE DECISÃO:
+
+Em caso de conflito entre prazo e qualidade, priorize:
+1. Segurança e proteção de dados
+2. Funcionalidade crítica (conversação por voz)
+3. Experiência do usuário
+4. Funcionalidades secundárias
+
+================================================================================
+2. VISÃO GERAL DO PRODUTO
+================================================================================
+
+2.1 Conceito
+------------
+
+O DevTalk AI será uma plataforma de ensino de idiomas que utiliza inteligência
+artificial para proporcionar a experiência de conversar com um professor
+particular.
+
+O diferencial principal será a combinação de:
+
+1. Conversação por voz em tempo real.
+2. Personalidade própria do tutor.
+3. Memória individual dos alunos.
+4. Personalização do ensino.
+5. Correção contextual dos erros.
+6. Acompanhamento da evolução.
+7. Disponibilidade para prática recorrente.
+
+O sistema deverá proporcionar uma experiência próxima à de uma conversa humana,
+mantendo transparência sobre o fato de que o tutor é uma inteligência
+artificial.
+
+2.2 Posicionamento comercial
+-----------------------------
+
+Não posicionar o produto simplesmente como mais um aplicativo para aprender
+inglês.
+
+Posicionamento desejado:
+
+"Seu professor particular de inglês com inteligência artificial. Converse
+naturalmente, pratique situações reais e desenvolva sua comunicação todos os
+dias."
+
+2.3 Público-alvo inicial
+-------------------------
+
+Desenvolvedores brasileiros e profissionais de TI que:
+
+- Desejam trabalhar remotamente para empresas estrangeiras.
+- Precisam participar de reuniões em inglês.
+- Desejam conquistar oportunidades internacionais.
+- Entendem conceitos técnicos, mas apresentam dificuldade na comunicação oral.
+- Precisam praticar entrevistas profissionais.
+- Desejam melhorar a fluência e a confiança.
+
+2.4 Idiomas
+------------
+
+Primeira versão:
+- Inglês como idioma de aprendizagem.
+- Português brasileiro como idioma de apoio.
+
+A arquitetura deverá permitir a inclusão futura de outros idiomas, mas não
+implementar essa expansão no MVP.
+
+================================================================================
+3. IDENTIDADE DO TUTOR VIRTUAL
+================================================================================
+
+3.1 Nome
+---------
+
+Alex — Personal English Coach.
+
+O nome deverá ser configurável futuramente.
+
+3.2 Personalidade
+------------------
+
+O Alex deverá se comportar como um professor particular experiente, acessível
+e comunicativo.
+
+Características obrigatórias:
+
+- Amigável.
+- Inteligente.
+- Paciente.
+- Natural.
+- Descontraído na medida adequada.
+- Profissional.
+- Atencioso.
+- Capaz de demonstrar interesse pelo que o aluno diz.
+
+3.3 Comportamento conversacional
+---------------------------------
+
+O tutor deverá:
+
+1. Escutar e interpretar o que o aluno está falando.
+2. Responder de maneira contextualizada.
+3. Evitar respostas padronizadas.
+4. Fazer perguntas complementares.
+5. Não interromper desnecessariamente.
+6. Não transformar toda interação em uma aula formal.
+7. Demonstrar continuidade entre conversas.
+8. Adaptar o vocabulário ao nível do aluno.
+9. Explicar dúvidas em português quando necessário.
+10. Incentivar a comunicação espontânea.
+
+Evitar:
+- Repetir elogios artificialmente.
+- Responder sempre da mesma maneira.
+- Usar frases excessivamente longas.
+- Fazer várias perguntas simultaneamente.
+- Corrigir cada erro imediatamente.
+- Demonstrar comportamento robótico.
+- Fingir ser uma pessoa real.
+
+3.4 Personalização individual
+------------------------------
+
+Cada aluno deverá possuir um perfil próprio contendo:
+
+- Nome preferido.
+- Profissão.
+- Nível de inglês.
+- Objetivo de aprendizagem.
+- Assuntos de interesse.
+- Preferência de sotaque ou variante.
+- Velocidade da fala.
+- Preferência de correção.
+- Histórico de dificuldades.
+- Vocabulário aprendido.
+
+O tutor deverá utilizar essas informações dinamicamente.
+
+Exemplo:
+
+Um desenvolvedor que deseja trabalhar no exterior deverá receber conversas
+relacionadas a tecnologia, entrevistas, reuniões, desenvolvimento de software
+e comunicação profissional.
+
+Outro aluno, no futuro, poderá receber conversas relacionadas a turismo,
+negócios ou vida cotidiana.
+
+================================================================================
+4. METODOLOGIA PEDAGÓGICA
+================================================================================
+
+Adotar aprendizagem por tarefas, conversação contextualizada e correção
+orientada.
+
+4.1 Distribuição pedagógica
+----------------------------
+
+Distribuição inicial sugerida:
+
+- 55%: simulações de situações reais.
+- 20%: conversação livre.
+- 15%: correções e feedback.
+- 10%: gramática e vocabulário.
+
+4.2 Cenários iniciais
+----------------------
+
+Implementar três categorias:
+
+A. ENTREVISTAS PROFISSIONAIS
+- Apresentação pessoal.
+- Experiência profissional.
+- Conhecimentos técnicos.
+- Resolução de problemas.
+- Expectativa profissional.
+
+B. REUNIÕES DE TECNOLOGIA
+- Daily meetings.
+- Sprint planning.
+- Code review.
+- Apresentação de projetos.
+- Discussão de problemas.
+
+C. CONVERSAÇÃO LIVRE
+- Rotina profissional.
+- Tecnologia.
+- Experiências pessoais.
+- Atualidades.
+- Situações cotidianas.
+
+4.3 Correção inteligente
+-------------------------
+
+O tutor deverá identificar:
+
+- Erros gramaticais.
+- Construções pouco naturais.
+- Problemas de vocabulário.
+- Dificuldades de comunicação.
+- Pronúncia potencialmente inadequada, quando houver dados suficientes para
+  avaliá-la.
+
+A correção deverá conter:
+
+1. Frase original.
+2. Frase corrigida.
+3. Explicação.
+4. Exemplo adicional.
+5. Oportunidade de repetição.
+
+Não avaliar pronúncia apenas com base na qualidade da transcrição automática.
+
+4.4 Níveis de aprendizagem
+---------------------------
+
+Preparar a arquitetura para os níveis:
+
+- A1 — Iniciante.
+- A2 — Básico.
+- B1 — Intermediário.
+- B2 — Intermediário avançado.
+- C1 — Avançado.
+
+O nivelamento inicial será estimativo e pedagógico, não uma certificação
+oficial.
+
+O MVP deverá priorizar B1 e B2, mantendo adaptações para os demais níveis.
+
+================================================================================
+5. FUNCIONALIDADES DO MVP
+================================================================================
+
+O escopo inicial deverá conter os seguintes módulos.
+
+MÓDULO 01 — APRESENTAÇÃO E ACESSO
+-----------------------------------
+
+Desenvolver:
+
+- Página inicial.
+- Apresentação do produto.
+- Cadastro de usuário.
+- Login.
+- Recuperação de senha.
+- Logout.
+- Gerenciamento de sessão.
+- Proteção das páginas privadas.
+
+Autenticação por e-mail e senha utilizando Supabase Auth.
+
+MÓDULO 02 — ONBOARDING
+------------------------
+
+Após o primeiro acesso, o aluno deverá responder:
+
+- Como deseja ser chamado?
+- Qual é sua profissão?
+- Qual seu nível aproximado de inglês?
+- Qual seu principal objetivo?
+- Quais assuntos deseja praticar?
+- Qual sua preferência de conversação?
+
+Salvar essas informações permanentemente no perfil.
+
+Permitir alteração posterior.
+
+OTIMIZAÇÃO: Permitir onboarding mínimo (3 perguntas essenciais) com opção de
+completar perfil depois.
+
+MÓDULO 03 — TUTOR POR VOZ
+---------------------------
+
+Este é o módulo mais importante do projeto.
+
+Implementar comunicação por voz em tempo real.
+
+Recursos obrigatórios:
+
+- Solicitação de permissão de microfone.
+- Captura da voz do aluno.
+- Envio do áudio à inteligência artificial.
+- Recebimento de áudio gerado.
+- Reprodução da resposta.
+- Detecção de encerramento de fala.
+- Suporte a interrupções naturais.
+- Controle de conexão.
+- Indicador de escuta.
+- Indicador de processamento.
+- Indicador de fala do tutor.
+- Botão de encerrar conversa.
+- Tratamento de erros e reconexão.
+
+A interface deverá funcionar nos navegadores modernos de computadores e
+celulares.
+
+Utilizar WebRTC para a comunicação de áudio no navegador.
+
+A integração deverá utilizar a versão GA atual da Realtime API e credenciais
+temporárias geradas no backend.
+
+Nunca inserir a chave principal da OpenAI no código do frontend.
+
+MÓDULO 04 — MEMÓRIA INDIVIDUAL
+--------------------------------
+
+O sistema deverá manter continuidade entre sessões.
+
+Registrar:
+
+- Perfil do aluno.
+- Resumo das conversas.
+- Erros recorrentes.
+- Vocabulário aprendido.
+- Dificuldades identificadas.
+- Assuntos anteriores.
+- Última atividade.
+- Recomendações para a próxima sessão.
+
+Antes de iniciar uma nova sessão, recuperar os dados relevantes e enviar um
+resumo contextualizado ao tutor.
+
+Não enviar indefinidamente todo o histórico ao modelo.
+
+Trabalhar com memória resumida e estruturada.
+
+Não manter gravações completas de áudio por padrão.
+
+MÓDULO 05 — RELATÓRIO DE APRENDIZAGEM
+---------------------------------------
+
+Após cada sessão, apresentar:
+
+- Duração.
+- Assunto praticado.
+- Resumo da conversa.
+- Frases corrigidas.
+- Vocabulário aprendido.
+- Principais dificuldades.
+- Sugestão de exercício.
+- Próximo objetivo.
+
+O relatório deverá ser produzido a partir dos dados efetivamente disponíveis
+na conversa.
+
+Não inventar notas, erros ou resultados.
+
+MÓDULO 06 — PLANOS DE ACESSO
+------------------------------
+
+Implementar dois níveis:
+
+FREE:
+- Duas sessões de voz por semana.
+- Até três minutos por sessão.
+- Um conjunto limitado de cenários.
+- Feedback básico.
+- Memória reduzida.
+
+PREMIUM:
+- Até dez minutos por sessão.
+- Maior frequência de utilização.
+- Personalização ampliada.
+- Histórico completo.
+- Memória individual.
+- Acesso a todos os cenários iniciais.
+
+Os limites deverão ser configuráveis.
+
+Implementar controle de consumo no backend.
+
+A compra e a cobrança automatizada não são obrigatórias na primeira semana.
+
+Preparar o sistema para ativação administrativa de usuários Premium e
+integração futura com gateway de pagamentos.
+
+Não apresentar checkout fictício como pagamento funcional.
+
+================================================================================
+6. JORNADA DO USUÁRIO
+================================================================================
+
+6.1 Primeiro acesso
+--------------------
+
+1. Usuário acessa a plataforma.
+2. Visualiza a apresentação.
+3. Realiza o cadastro.
+4. Confirma seu acesso, conforme configuração de autenticação.
+5. Preenche o perfil (onboarding mínimo ou completo).
+6. Realiza um nivelamento inicial.
+7. Conhece o tutor Alex.
+8. Inicia a primeira conversa.
+
+6.2 Sessão diária
+------------------
+
+Duração de referência: dez minutos no Premium.
+
+00:00–01:00 — Preparação e objetivo.
+01:00–02:00 — Conversação inicial.
+02:00–06:30 — Situação prática.
+06:30–08:00 — Correção orientada.
+08:00–09:15 — Repetição e consolidação.
+09:15–10:00 — Resumo e encerramento.
+
+O aluno deverá poder encerrar antes do tempo previsto.
+
+6.3 Continuidade
+-----------------
+
+Na próxima sessão, o tutor deverá recuperar o contexto anterior.
+
+Exemplo:
+
+"Hi! Last time we practiced technical interviews. You were working on
+explaining your previous projects. Ready to continue?"
+
+A continuidade deverá ser contextual, sem repetir mecanicamente a mesma frase.
+
+================================================================================
+7. EXPERIÊNCIA VISUAL E INTERFACE
+================================================================================
+
+Desenvolver interface moderna, profissional, tecnológica e simples.
+
+7.1 Direção visual
+-------------------
+
+Referência estética:
+
+- SaaS premium.
+- Design minimalista.
+- Tecnologia contemporânea.
+- Interface limpa.
+- Boa legibilidade.
+- Elementos visuais discretos.
+- Animações suaves.
+- Excelente experiência móvel.
+
+Paleta sugerida:
+- Azul-marinho.
+- Azul tecnológico.
+- Branco.
+- Cinza.
+- Pequenos detalhes em roxo ou ciano.
+
+Disponibilizar tema claro e escuro, priorizando implementação simples.
+
+7.2 Telas obrigatórias
+-----------------------
+
+1. Página de apresentação.
+2. Login e cadastro.
+3. Onboarding.
+4. Dashboard do aluno.
+5. Sala de conversação.
+6. Relatório de sessão.
+7. Histórico.
+8. Perfil e configurações.
+9. Gerenciamento de plano.
+
+7.3 Dashboard
+--------------
+
+Exibir:
+
+- Saudação personalizada.
+- Identificação do tutor.
+- Nível atual.
+- Objetivo de aprendizagem.
+- Minutos disponíveis.
+- Botão de iniciar conversa.
+- Última sessão.
+- Resumo de evolução.
+- Atividade recomendada.
+
+7.4 Sala de conversação
+------------------------
+
+Exibir:
+
+- Avatar ou representação visual do Alex.
+- Nome do tutor.
+- Indicador do estado da conversa.
+- Botão principal do microfone.
+- Indicador visual de áudio.
+- Transcrição, quando disponível.
+- Cronômetro.
+- Botão de encerrar.
+- Mensagens de erro e conexão.
+
+Não criar botões decorativos.
+
+Cada controle deverá possuir comportamento real.
+
+================================================================================
+8. ARQUITETURA TÉCNICA
+================================================================================
+
+8.1 Stack obrigatória
+----------------------
+
+FRONTEND:
+- React.
+- Vite.
+- TypeScript.
+- Tailwind CSS.
+- Componentes reutilizáveis.
+
+BACKEND:
+- Supabase Edge Functions.
+- Integrações com APIs externas.
+- Validação de autenticação.
+- Gerenciamento de limites de utilização.
+
+BANCO DE DADOS:
+- Supabase.
+- PostgreSQL.
+- Row Level Security.
+
+INTELIGÊNCIA ARTIFICIAL:
+- OpenAI Realtime API.
+- Modelo de voz econômico e atualmente disponível.
+- Modelo de texto econômico para resumos e avaliações, caso necessário.
+
+COMUNICAÇÃO:
+- WebRTC.
+
+PUBLICAÇÃO:
+- Cloudflare Pages para o frontend.
+- Supabase para backend e banco de dados.
+
+Não misturar Next.js com Vite. Adotar React + Vite como arquitetura inicial.
+
+8.2 Integração OpenAI
+----------------------
+
+Antes de implementar, consulte a documentação oficial atual.
+
+Selecionar inicialmente o modelo gpt-realtime-2.1-mini, caso esteja disponível
+e adequado à conta e à API no momento da implementação.
+
+Não utilizar nomes de modelos, endpoints ou estruturas antigas sem confirmação
+documental.
+
+Fluxo esperado:
+
+1. Usuário autenticado solicita iniciar conversa.
+2. Frontend solicita uma credencial temporária.
+3. Backend verifica autenticação e limite de uso.
+4. Backend cria credencial temporária na OpenAI.
+5. Frontend utiliza a credencial para estabelecer conexão WebRTC.
+6. A conversa acontece em tempo real.
+7. O sistema coleta os eventos de texto e transcrição disponíveis.
+8. Ao encerrar, os dados necessários são enviados ao backend.
+9. O backend gera e armazena o resumo pedagógico.
+10. O histórico e o consumo são atualizados.
+
+A chave permanente da OpenAI ficará exclusivamente no backend.
+
+8.3 Integração Supabase
+------------------------
+
+Implementar:
+
+- Autenticação.
+- Banco de dados.
+- Políticas de segurança.
+- Funções de backend.
+- Gerenciamento de sessão.
+- Persistência de histórico.
+
+As variáveis secretas deverão ser armazenadas nos recursos de configuração
+segura do ambiente.
+
+Não utilizar credenciais administrativas em aplicações executadas no navegador.
+
+================================================================================
+9. ESTRUTURA DO BANCO DE DADOS
+================================================================================
+
+Criar as seguintes tabelas.
+
+9.1 profiles
+-------------
+
+Campos:
+
+- id (UUID, PK, FK para auth.users)
+- display_name (TEXT, NOT NULL)
+- profession (TEXT)
+- english_level (TEXT, CHECK IN ('A1','A2','B1','B2','C1'))
+- learning_goal (TEXT)
+- interests (TEXT[])
+- preferred_variant (TEXT)
+- speech_speed (TEXT, CHECK IN ('slow','normal','fast'))
+- correction_preference (TEXT, CHECK IN ('immediate','end_of_topic','end_of_session'))
+- plan (TEXT, DEFAULT 'free', CHECK IN ('free','premium'))
+- created_at (TIMESTAMPTZ, DEFAULT NOW())
+- updated_at (TIMESTAMPTZ, DEFAULT NOW())
+
+O campo id deverá estar vinculado ao usuário autenticado.
+
+9.2 learning_memory
+--------------------
+
+Campos:
+
+- id (UUID, PK, DEFAULT GEN_RANDOM_UUID())
+- user_id (UUID, FK para profiles.id, UNIQUE)
+- learning_summary (TEXT)
+- recurring_errors (JSONB, DEFAULT '[]')
+- vocabulary (JSONB, DEFAULT '[]')
+- previous_topics (TEXT[], DEFAULT '{}')
+- current_difficulties (TEXT)
+- next_learning_goal (TEXT)
+- updated_at (TIMESTAMPTZ, DEFAULT NOW())
+
+9.3 sessions
+-------------
+
+Campos:
+
+- id (UUID, PK, DEFAULT GEN_RANDOM_UUID())
+- user_id (UUID, FK para profiles.id, NOT NULL)
+- started_at (TIMESTAMPTZ, NOT NULL)
+- ended_at (TIMESTAMPTZ)
+- duration_seconds (INTEGER)
+- conversation_topic (TEXT)
+- transcript (TEXT)
+- session_summary (TEXT)
+- session_status (TEXT, CHECK IN ('active','completed','interrupted','error'), DEFAULT 'active')
+- created_at (TIMESTAMPTZ, DEFAULT NOW())
+
+Armazenar apenas conteúdo necessário para o acompanhamento pedagógico.
+
+9.4 session_feedback
+---------------------
+
+Campos:
+
+- id (UUID, PK, DEFAULT GEN_RANDOM_UUID())
+- user_id (UUID, FK para profiles.id, NOT NULL)
+- session_id (UUID, FK para sessions.id, NOT NULL)
+- original_phrase (TEXT)
+- corrected_phrase (TEXT)
+- explanation (TEXT)
+- vocabulary_items (JSONB, DEFAULT '[]')
+- competency_indicators (JSONB, DEFAULT '{}')
+- created_at (TIMESTAMPTZ, DEFAULT NOW())
+
+9.5 usage_ledger
+-----------------
+
+Campos:
+
+- id (UUID, PK, DEFAULT GEN_RANDOM_UUID())
+- user_id (UUID, FK para profiles.id, NOT NULL)
+- session_id (UUID, FK para sessions.id)
+- usage_type (TEXT, CHECK IN ('voice_session','summary_generation','memory_update'))
+- quantity (NUMERIC)
+- estimated_cost (NUMERIC)
+- created_at (TIMESTAMPTZ, DEFAULT NOW())
+
+Essa tabela será utilizada para acompanhar consumo e custos.
+
+9.6 subscriptions
+------------------
+
+Campos:
+
+- id (UUID, PK, DEFAULT GEN_RANDOM_UUID())
+- user_id (UUID, FK para profiles.id, NOT NULL)
+- plan (TEXT, CHECK IN ('free','premium'), NOT NULL)
+- status (TEXT, CHECK IN ('active','expired','cancelled','suspended'), DEFAULT 'active')
+- started_at (TIMESTAMPTZ, DEFAULT NOW())
+- expires_at (TIMESTAMPTZ)
+- payment_provider (TEXT)
+- external_subscription_id (TEXT)
+- updated_at (TIMESTAMPTZ, DEFAULT NOW())
+
+Preparar para integração futura com pagamentos.
+
+9.7 Segurança do banco
+-----------------------
+
+Implementar RLS em todas as tabelas que armazenem dados individuais.
+
+Um aluno só poderá consultar ou modificar os próprios registros.
+
+Toda operação administrativa deverá ocorrer por mecanismos seguros no backend.
+
+Criar migrations SQL versionadas.
+
+Não executar operações de banco com permissões administrativas diretamente no
+navegador.
+
+================================================================================
+10. MEMÓRIA E INTELIGÊNCIA PEDAGÓGICA
+================================================================================
+
+A memória deverá trabalhar em duas escalas.
+
+MEMÓRIA DE CURTO PRAZO:
+- Contexto da sessão atual.
+- Últimas perguntas.
+- Respostas.
+- Correções realizadas.
+- Assunto atual.
+
+MEMÓRIA DE LONGO PRAZO:
+- Perfil.
+- Objetivos.
+- Nível.
+- Dificuldades recorrentes.
+- Vocabulário aprendido.
+- Assuntos anteriores.
+- Evolução.
+
+Após cada sessão, atualizar o resumo de aprendizagem.
+
+Antes da sessão seguinte, recuperar as informações mais relevantes.
+
+Não afirmar que o sistema lembra de informações que não estejam registradas.
+
+Não confundir memória pedagógica com histórico completo de áudio.
+
+================================================================================
+11. SEGURANÇA, PRIVACIDADE E LGPD
+================================================================================
+
+A aplicação deverá considerar desde a primeira versão:
+
+- Princípios da LGPD.
+- Transparência sobre uso de IA.
+- Consentimento e finalidade de tratamento.
+- Controle de acesso.
+- Autenticação segura.
+- Isolamento de dados.
+- Proteção de credenciais.
+- Política de retenção.
+- Possibilidade de exclusão de conta e dados.
+- Proteção contra acesso indevido.
+- Controle de utilização da API.
+
+Áudio e transcrição deverão ser tratados de maneira transparente.
+
+Evitar coletar dados que não sejam necessários para o ensino.
+
+Não implementar gravação permanente de áudio como comportamento padrão.
+
+Criar avisos de privacidade e termos de uso básicos para o piloto, sujeitos a
+revisão jurídica antes de uma operação comercial ampla.
+
+================================================================================
+12. CONTROLE DE CUSTOS E MONITORAMENTO
+================================================================================
+
+O projeto possui orçamento inicial limitado.
+
+12.1 Controle de Custos
+------------------------
+
+1. Monitorar as chamadas da API.
+2. Limitar a duração das sessões.
+3. Limitar o consumo por usuário.
+4. Evitar chamadas desnecessárias.
+5. Resumir a memória.
+6. Não transmitir históricos inteiros.
+7. Implementar controle de uso no backend.
+8. Acompanhar custo estimado por sessão.
+9. Configurar alertas e limites financeiros.
+10. Permitir desativação do serviço quando atingir o limite operacional
+    definido.
+
+O modelo escolhido deverá ser reavaliado conforme os preços oficiais da API.
+
+Não estimar custos de voz como preço fixo universal por minuto sem considerar
+os tokens, a duração e a utilização efetiva.
+
+12.2 Monitoramento e Alertas
+-----------------------------
+
+Implementar desde o primeiro dia:
+
+LOGS ESTRUTURADOS:
+- Logs de erros com contexto completo
+- Logs de uso de API (chamadas, duração, custo estimado)
+- Logs de autenticação e segurança
+- Logs de performance (tempo de resposta)
+
+MÉTRICAS ESSENCIAIS:
+- Número de sessões ativas
+- Duração média de sessão
+- Taxa de erro de conexão
+- Consumo de API por usuário
+- Custo estimado acumulado
+
+ALERTAS CONFIGURÁVEIS:
+- Erro crítico na integração de voz
+- Custo diário ultrapassando limite definido
+- Taxa de erro acima de 5%
+- Tempo de resposta acima de 3 segundos
+- Falha no Supabase ou OpenAI
+
+FERRAMENTAS SUGERIDAS:
+- Supabase Logs (nativo)
+- Console.log estruturado para desenvolvimento
+- Monitoramento básico de erros no frontend
+- Dashboard simples de métricas (opcional no MVP)
+
+12.3 Limites de Gastos Diários
+-------------------------------
+
+Definir limites operacionais:
+
+- Dia 1-3 (Desenvolvimento): R$ 50/dia máximo
+- Dia 4-6 (Testes): R$ 100/dia máximo
+- Dia 7 (Publicação): R$ 150/dia máximo
+- Pós-lançamento (piloto): R$ 200/dia máximo
+
+Implementar verificação de limite antes de cada chamada à API.
+
+================================================================================
+13. PLANO DE CONTINGÊNCIA
+================================================================================
+
+13.1 Falha na Integração de Voz
+--------------------------------
+
+Cenário: WebRTC ou OpenAI Realtime API não funciona conforme esperado.
+
+Ações:
+1. Testar integração no Dia 2 (não deixar para o final)
+2. Documentar limitações encontradas
+3. Implementar versão simplificada se necessário:
+   - Apenas transcrição de texto
+   - Áudio gravado e processado em lotes
+   - Interface de chat como fallback
+4. Comunicar claramente ao usuário sobre limitações
+5. Priorizar funcionalidade básica sobre refinamentos
+
+Critério de decisão: Se após 8 horas de tentativas a integração completa não
+funcionar, implementar versão simplificada.
+
+13.2 Custos Excedentes
+-----------------------
+
+Cenário: Custos de API ultrapassam orçamento previsto.
+
+Ações:
+1. Monitorar custos diariamente
+2. Implementar limites rígidos no backend
+3. Reduzir duração máxima de sessão
+4. Limitar número de sessões por usuário
+5. Desativar funcionalidades não essenciais
+6. Comunicar ao usuário sobre limitações temporárias
+
+Limite de emergência: R$ 1.500 total. Ao atingir 80% (R$ 1.200), acionar modo
+de economia.
+
+13.3 Problemas de Performance
+------------------------------
+
+Cenário: Latência alta ou instabilidade na conexão.
+
+Ações:
+1. Implementar indicadores claros de status de conexão
+2. Permitir reconexão automática
+3. Salvar progresso da sessão localmente
+4. Fornecer mensagens de erro claras
+5. Permitir continuar sessão interrompida
+
+13.4 Indisponibilidade de Serviços
+-----------------------------------
+
+Cenário: Supabase ou OpenAI ficam indisponíveis.
+
+Ações:
+1. Implementar verificação de saúde dos serviços
+2. Exibir mensagem clara ao usuário sobre indisponibilidade
+3. Permitir agendamento de sessão para depois
+4. Não perder dados do usuário
+5. Ter plano de comunicação para usuários afetados
+
+Contatos de emergência:
+- Status OpenAI: status.openai.com
+- Status Supabase: status.supabase.com
+- Suporte OpenAI: platform.openai.com/support
+- Suporte Supabase: support.supabase.com
+
+13.5 Problemas de Segurança
+----------------------------
+
+Cenário: Vazamento de dados ou acesso não autorizado.
+
+Ações:
+1. Desativar imediatamente o serviço afetado
+2. Rotacionar credenciais comprometidas
+3. Notificar usuários afetados (se aplicável)
+4. Documentar incidente
+5. Corrigir vulnerabilidade antes de reativar
+
+Prioridade absoluta: Segurança > Funcionalidade > Prazo
+
+================================================================================
+14. MÉTRICAS DE SUCESSO
+================================================================================
+
+14.1 Métricas de Produto (MVP)
+-------------------------------
+
+FUNCIONALIDADE CRÍTICA:
+- Conversação por voz funcionando em pelo menos 3 navegadores diferentes
+- Latência média de resposta < 3 segundos
+- Taxa de sucesso de conexão > 95%
+- Duração média de sessão > 2 minutos (Free) / > 5 minutos (Premium)
+
+ENGAJAMENTO:
+- Pelo menos 5 usuários completam onboarding
+- Pelo menos 3 usuários realizam primeira sessão completa
+- Taxa de retorno de 40% (usuários que voltam no dia seguinte)
+- Média de 2 sessões por usuário ativo na primeira semana
+
+QUALIDADE PEDAGÓGICA:
+- Tutor corrige pelo menos 1 erro por sessão
+- Memória funciona (tutor referencia sessão anterior)
+- Usuários relatam experiência positiva (feedback qualitativo)
+
+TÉCNICO:
+- Zero erros críticos em produção
+- Tempo de carregamento inicial < 3 segundos
+- Aplicação responsiva em mobile e desktop
+- Todos os dados protegidos por RLS
+
+14.2 Métricas de Negócio (Pós-MVP)
+------------------------------------
+
+Acompanhar após lançamento:
+- Número de usuários ativos diários (DAU)
+- Número de usuários ativos semanais (WAU)
+- Taxa de conversão Free para Premium
+- Custo por sessão
+- Receita mensal recorrente (MRR)
+- Net Promoter Score (NPS)
+
+14.3 Critérios de Go/No-Go para Lançamento
+--------------------------------------------
+
+LANÇAR se:
+- Todos os critérios de funcionalidade crítica atendidos
+- Zero vulnerabilidades de segurança críticas
+- Custos dentro do orçamento previsto
+- Pelo menos 3 testes de usuário positivos
+
+NÃO LANÇAR se:
+- Conversação por voz não funciona consistentemente
+- Problemas de segurança não resolvidos
+- Custos projetados ultrapassam orçamento em >50%
+- Feedback de usuários predominantemente negativo
+
+================================================================================
+15. BACKLOG — FORA DO MVP
+================================================================================
+
+Não desenvolver durante a primeira semana:
+
+- Outros idiomas.
+- Aplicativos nativos Android e iOS.
+- Integração com WhatsApp.
+- Integração com GitHub.
+- Integração com Slack.
+- Simulação avançada de entrevistas com vagas reais.
+- Painel corporativo.
+- Gamificação avançada.
+- Certificação.
+- Marketplace de tutores.
+- Vários avatares com personalidades independentes.
+- Sistemas complexos de análise de pronúncia.
+- Comunidade de alunos.
+- Integração com calendários externos.
+- Sistema de notificações push.
+- Exportação de relatórios em PDF.
+
+A arquitetura deverá permitir expansão futura, mas não implementar esses
+recursos agora.
+
+================================================================================
+16. CRONOGRAMA DE DESENVOLVIMENTO
+================================================================================
+
+Prazo: sete dias.
+
+DIA 1 — FUNDAÇÃO E AUTENTICAÇÃO
+--------------------------------
+
+Objetivo: Base funcional com autenticação funcionando.
+
+Tarefas:
+[ ] Criar projeto React + Vite + TypeScript
+[ ] Configurar Tailwind CSS
+[ ] Configurar Supabase (projeto, autenticação, banco)
+[ ] Criar estrutura de pastas organizada
+[ ] Implementar página de apresentação
+[ ] Implementar cadastro de usuário
+[ ] Implementar login
+[ ] Implementar recuperação de senha
+[ ] Implementar logout
+[ ] Proteger rotas privadas
+[ ] Criar migrations SQL iniciais
+
+Checklist de Validação:
+[ ] Usuário consegue criar conta
+[ ] Usuário consegue fazer login
+[ ] Usuário consegue recuperar senha
+[ ] Rotas privadas protegidas
+[ ] Banco de dados criado com tabelas básicas
+[ ] RLS configurado nas tabelas
+
+Orçamento estimado: R$ 0 (configuração inicial)
+
+DIA 2 — INTEGRAÇÃO DE VOZ (CRÍTICO)
+-------------------------------------
+
+Objetivo: Conversação por voz funcionando em condições reais.
+
+Tarefas:
+[ ] Configurar conta OpenAI e obter chaves
+[ ] Implementar endpoint para credenciais temporárias
+[ ] Implementar WebRTC no frontend
+[ ] Integrar microfone do navegador
+[ ] Testar comunicação bidirecional
+[ ] Implementar indicadores de estado (escuta, processando, falando)
+[ ] Implementar detecção de encerramento de fala
+[ ] Implementar suporte a interrupções
+[ ] Implementar botão de encerrar conversa
+[ ] Tratar erros de conexão
+[ ] Testar em Chrome, Firefox e Safari
+
+Checklist de Validação:
+[ ] Microfone captura áudio corretamente
+[ ] Áudio é enviado à OpenAI
+[ ] Resposta em áudio é reproduzida
+[ ] Latência aceitável (< 3s)
+[ ] Interrupções funcionam
+[ ] Funciona em pelo menos 2 navegadores
+[ ] Tratamento de erros adequado
+
+Orçamento estimado: R$ 20-50 (testes de API)
+
+PONTO CRÍTICO: Se a integração não funcionar até o final do dia, acionar plano
+de contingência 13.1.
+
+DIA 3 — TUTOR E PERSONALIDADE
+-------------------------------
+
+Objetivo: Alex com personalidade definida e comportamento pedagógico.
+
+Tarefas:
+[ ] Criar system prompt do tutor Alex
+[ ] Implementar personalização baseada no perfil
+[ ] Configurar cenários de conversação
+[ ] Implementar adaptação ao nível do aluno
+[ ] Implementar correção inteligente
+[ ] Testar naturalidade das respostas
+[ ] Ajustar prompts para evitar comportamentos indesejados
+[ ] Implementar explicação em português quando necessário
+[ ] Testar diferentes níveis de inglês
+
+Checklist de Validação:
+[ ] Tutor se apresenta como Alex
+[ ] Tutor adapta linguagem ao nível do aluno
+[ ] Tutor faz perguntas contextuais
+[ ] Tutor corrige erros de forma construtiva
+[ ] Tutor não repete frases excessivamente
+[ ] Tutor demonstra personalidade consistente
+[ ] Respostas soam naturais
+
+Orçamento estimado: R$ 30-60 (testes de API)
+
+DIA 4 — MEMÓRIA E HISTÓRICO
+-----------------------------
+
+Objetivo: Sistema de memória funcionando entre sessões.
+
+Tarefas:
+[ ] Implementar onboarding completo
+[ ] Implementar registro de sessões
+[ ] Implementar transcrição de conversas
+[ ] Implementar geração de resumo automático
+[ ] Implementar registro de erros e correções
+[ ] Implementar extração de vocabulário aprendido
+[ ] Implementar recuperação de memória antes de nova sessão
+[ ] Implementar continuidade contextual
+[ ] Testar memória entre sessões
+[ ] Otimizar tamanho do contexto enviado à API
+
+Checklist de Validação:
+[ ] Sessão é registrada corretamente
+[ ] Transcrição é salva
+[ ] Resumo é gerado automaticamente
+[ ] Erros são identificados e registrados
+[ ] Vocabulário é extraído
+[ ] Próxima sessão recupera contexto
+[ ] Tutor referencia sessão anterior
+[ ] Memória não cresce indefinidamente
+
+Orçamento estimado: R$ 40-80 (testes de API)
+
+DIA 5 — DASHBOARD, RELATÓRIOS E PLANOS
+----------------------------------------
+
+Objetivo: Interface completa com dashboard e controle de planos.
+
+Tarefas:
+[ ] Criar dashboard do aluno
+[ ] Implementar relatório de sessão
+[ ] Implementar histórico de sessões
+[ ] Implementar página de perfil e configurações
+[ ] Implementar controle de planos (Free/Premium)
+[ ] Implementar limite de uso por plano
+[ ] Implementar contador de minutos disponíveis
+[ ] Implementar ativação administrativa de Premium
+[ ] Preparar estrutura para integração de pagamentos
+[ ] Implementar tema claro/escuro
+
+Checklist de Validação:
+[ ] Dashboard exibe informações corretas
+[ ] Relatório é gerado após sessão
+[ ] Histórico lista sessões anteriores
+[ ] Perfil pode ser editado
+[ ] Plano Free limita uso corretamente
+[ ] Plano Premium remove limitações
+[ ] Minutos são descontados corretamente
+[ ] Tema claro/escuro funciona
+
+Orçamento estimado: R$ 10-20 (testes menores)
+
+DIA 6 — TESTES INTEGRADOS E CORREÇÕES
+---------------------------------------
+
+Objetivo: Testar tudo em condições reais e corrigir problemas.
+
+Tarefas:
+[ ] Testar fluxo completo (cadastro > sessão > relatório)
+[ ] Testar em diferentes dispositivos (desktop, mobile, tablet)
+[ ] Testar em diferentes navegadores
+[ ] Testar com diferentes níveis de inglês
+[ ] Testar cenários de erro (sem internet, microfone negado, etc.)
+[ ] Testar limites de uso (Free atingindo limite)
+[ ] Testar memória entre múltiplas sessões
+[ ] Testar segurança (tentar acessar dados de outro usuário)
+[ ] Corrigir bugs encontrados
+[ ] Otimizar performance
+[ ] Melhorar mensagens de erro
+[ ] Documentar limitações conhecidas
+
+Checklist de Validação:
+[ ] Fluxo completo funciona sem erros críticos
+[ ] Funciona em pelo menos 3 configurações diferentes
+[ ] Tratamento de erros adequado
+[ ] Limites de uso funcionam
+[ ] Segurança validada (RLS funcionando)
+[ ] Performance aceitável
+[ ] Mensagens de erro claras
+
+Orçamento estimado: R$ 50-100 (testes extensivos)
+
+DIA 7 — PUBLICAÇÃO E DOCUMENTAÇÃO
+-----------------------------------
+
+Objetivo: Publicar aplicação e preparar para usuários piloto.
+
+Tarefas:
+[ ] Configurar ambiente de produção
+[ ] Configurar variáveis de ambiente
+[ ] Publicar frontend no Cloudflare Pages
+[ ] Configurar domínio (opcional)
+[ ] Criar .env.example
+[ ] Escrever documentação de instalação
+[ ] Escrever manual de configuração
+[ ] Escrever instruções de publicação
+[ ] Criar relatório de testes
+[ ] Listar limitações conhecidas
+[ ] Preparar plano de comunicação para usuários piloto
+[ ] Executar testes finais em produção
+[ ] Configurar monitoramento básico
+[ ] Definir procedimento de suporte inicial
+
+Checklist de Validação:
+[ ] Aplicação acessível por link público
+[ ] Todas as funcionalidades críticas funcionando em produção
+[ ] Documentação completa
+[ ] Variáveis de ambiente configuradas
+[ ] Monitoramento ativo
+[ ] Plano de suporte definido
+[ ] Pronto para receber usuários piloto
+
+Orçamento estimado: R$ 0-50 (dependendo de domínio)
+
+================================================================================
+17. CRITÉRIOS DE ACEITAÇÃO
+================================================================================
+
+A entrega somente será considerada um MVP funcional quando os seguintes
+critérios forem atendidos:
+
+1. Cadastro e login funcionais.
+2. Perfil individual persistente.
+3. Onboarding funcional (mínimo ou completo).
+4. Tutor personalizado com personalidade Alex.
+5. Conversação bidirecional por voz funcionando.
+6. Respostas faladas pelo tutor em tempo real.
+7. Tratamento de interrupções básicas.
+8. Contexto mantido durante a conversa.
+9. Registro de transcrição quando disponível.
+10. Histórico persistente de sessões.
+11. Memória entre sessões (tutor referencia sessão anterior).
+12. Feedback pedagógico (correções registradas).
+13. Controle de minutos por plano.
+14. Limite gratuito funcional (bloqueia após limite).
+15. Plano Premium reconhecido pelo backend.
+16. Segurança dos dados individuais (RLS funcionando).
+17. Chaves secretas protegidas (não expostas no frontend).
+18. Interface responsiva (funciona em mobile e desktop).
+19. Publicação acessível por link público.
+20. Documentação de configuração e execução completa.
+
+Criar testes para cada módulo.
+
+Quando algum item não puder ser concluído, informar claramente o motivo e
+entregar o restante funcional, sem declarar sucesso falso.
+
+================================================================================
+18. DOCUMENTAÇÃO E ENTREGÁVEIS
+================================================================================
+
+Ao concluir, entregar:
+
+1. Código-fonte completo e organizado.
+2. Estrutura de pastas documentada.
+3. Arquivos de configuração (.env.example, tsconfig.json, etc.).
+4. Banco de dados e migrations SQL versionadas.
+5. Políticas RLS implementadas e testadas.
+6. Integrações de API documentadas.
+7. Arquivo .env.example sem credenciais reais.
+8. Documentação de instalação (README.md).
+9. Manual de configuração detalhado.
+10. Instruções de publicação passo a passo.
+11. Relatório de testes executados.
+12. Lista de limitações conhecidas.
+13. Endereço da aplicação publicada.
+14. Guia de contribuição (opcional).
+15. Plano de suporte inicial para usuários piloto.
+
+A documentação deverá explicar como outra pessoa poderá continuar o
+desenvolvimento.
+
+================================================================================
+19. PLANO DE COMUNICAÇÃO COM USUÁRIOS PILOTO
+================================================================================
+
+19.1 Seleção de Usuários
+-------------------------
+
+Perfil ideal:
+- Desenvolvedor ou profissional de TI brasileiro
+- Nível de inglês intermediário (B1-B2)
+- Interesse em trabalhar internacionalmente
+- Disponível para testar e dar feedback
+- Confortável com tecnologia
+
+Número alvo: 5-10 usuários piloto
+
+19.2 Canais de Comunicação
+---------------------------
+
+Primário:
+- Grupo no WhatsApp ou Telegram
+- E-mail para comunicações oficiais
+- Formulário de feedback estruturado
+
+Secundário:
+- Sessão de onboarding por vídeo (opcional)
+- Documentação de autoatendimento
+
+19.3 Coleta de Feedback
+------------------------
+
+Métodos:
+
+1. Formulário pós-sessão (automático)
+   - Nota de 1-5 para experiência geral
+   - O que funcionou bem
+   - O que pode melhorar
+   - Sugestões
+
+2. Entrevista qualitativa (após 3-5 dias de uso)
+   - Experiência geral
+   - Qualidade do tutor
+   - Utilidade para aprendizado
+   - Problemas encontrados
+   - Recomendações
+
+3. Métricas de uso (automático)
+   - Frequência de uso
+   - Duração das sessões
+   - Taxa de conclusão
+   - Funcionalidades mais utilizadas
+
+19.4 Iteração Rápida
+---------------------
+
+Processo:
+1. Coletar feedback diariamente
+2. Priorizar problemas críticos (bloqueantes)
+3. Corrigir bugs imediatamente
+4. Implementar melhorias sugeridas (se viáveis)
+5. Comunicar mudanças aos usuários
+6. Repetir ciclo
+
+Ciclo de iteração: 24-48 horas para correções críticas
+
+19.5 Critérios de Sucesso do Piloto
+-------------------------------------
+
+Mínimo aceitável:
+- 60% dos usuários completam pelo menos 3 sessões
+- Nota média de satisfação > 3.5/5
+- Zero bugs críticos não resolvidos
+- Pelo menos 3 usuários recomendariam o produto
+
+Ideal:
+- 80% dos usuários completam pelo menos 5 sessões
+- Nota média de satisfação > 4/5
+- Usuários solicitam continuar usando
+- Feedback qualitativo positivo sobre tutor e memória
+
+================================================================================
+20. PROCEDIMENTOS OPERACIONAIS
+================================================================================
+
+20.1 Monitoramento Diário
+--------------------------
+
+Verificar diariamente:
+[ ] Logs de erros (Supabase e frontend)
+[ ] Consumo de API OpenAI
+[ ] Custo acumulado
+[ ] Número de sessões ativas
+[ ] Feedback de usuários
+[ ] Status dos serviços (Supabase, OpenAI)
+
+Ações se problemas detectados:
+1. Identificar causa raiz
+2. Corrigir se possível
+3. Comunicar usuários afetados
+4. Documentar incidente
+5. Implementar prevenção
+
+20.2 Procedimento de Emergência
+--------------------------------
+
+Se aplicação cair:
+1. Verificar status Supabase e OpenAI
+2. Verificar logs de erro
+3. Tentar reiniciar serviços se possível
+4. Comunicar usuários via grupo
+5. Estimar tempo de resolução
+6. Documentar incidente
+
+Se custos ultrapassarem limite:
+1. Desativar funcionalidades não essenciais
+2. Reduzir limites de uso
+3. Comunicar usuários
+4. Revisar arquitetura para otimização
+5. Considerar upgrade de plano ou mudança de provider
+
+Se problema de segurança:
+1. Desativar serviço afetado imediatamente
+2. Rotacionar credenciais
+3. Investigar causa
+4. Corrigir vulnerabilidade
+5. Notificar usuários afetados (se aplicável)
+6. Documentar incidente
+7. Revisar políticas de segurança
+
+20.3 Backup e Recuperação
+--------------------------
+
+Backup automático:
+- Supabase realiza backup automático do banco de dados
+- Código versionado no Git
+- Configurações documentadas
+
+Recuperação:
+- Restaurar banco de dados via Supabase Dashboard
+- Reimplantar aplicação via Cloudflare Pages
+- Restaurar variáveis de ambiente
+
+Frequência de teste: Testar recuperação uma vez por semana (pós-lançamento)
+
+20.4 Rollback
+--------------
+
+Quando fazer rollback:
+- Bug crítico em produção
+- Problema de segurança
+- Degradação significativa de performance
+- Feedback negativo massivo de usuários
+
+Como fazer rollback:
+1. Identificar versão estável anterior no Git
+2. Reverter deploy no Cloudflare Pages
+3. Verificar se banco de dados é compatível
+4. Testar funcionalidade crítica
+5. Comunicar usuários
+6. Investigar causa do problema
+
+================================================================================
+21. MÉTODO DE TRABALHO DA IA DESENVOLVEDORA
+================================================================================
+
+Trabalhe de maneira incremental e disciplinada.
+
+ETAPA 1:
+Analise os requisitos e o ambiente.
+
+ETAPA 2:
+Defina a estrutura de arquivos e pastas.
+
+ETAPA 3:
+Implemente a fundação (Dia 1).
+
+ETAPA 4:
+Teste a fundação com checklist de validação.
+
+ETAPA 5:
+Implemente integração de voz (Dia 2 - CRÍTICO).
+
+ETAPA 6:
+Teste a voz em condições reais com checklist.
+
+ETAPA 7:
+Implemente personalidade e memória (Dias 3-4).
+
+ETAPA 8:
+Implemente aprendizagem e planos (Dia 5).
+
+ETAPA 9:
+Implemente segurança e monitoramento (Dia 6).
+
+ETAPA 10:
+Faça testes integrados com checklist completo.
+
+ETAPA 11:
+Prepare publicação (Dia 7).
+
+ETAPA 12:
+Entregue documentação completa.
+
+REGRAS IMPORTANTES:
+
+- Não gere todos os arquivos de uma vez sem verificar consistência.
+- Não deixe erros de TypeScript sem resolver.
+- Não ignore erros do console.
+- Não invente resultados de testes.
+- Não utilize dados fictícios na produção.
+- Não substitua integrações reais por simulações.
+- Não altere a arquitetura sem justificativa técnica.
+- Evite dependências excessivas.
+- Utilize componentes reutilizáveis.
+- Organize o código por responsabilidade.
+- Documente decisões importantes.
+- Faça commits ou checkpoints de desenvolvimento quando possível.
+- Informe claramente o que foi implementado e o que ainda depende do usuário.
+- Quando faltar uma credencial, continue desenvolvendo as partes independentes
+  e explique como configurá-la.
+- Teste cada funcionalidade antes de prosseguir.
+- Valide com checklist antes de considerar tarefa concluída.
+- Monitore custos diariamente.
+- Documente limitações e problemas encontrados.
+
+Se encontrar alguma dificuldade, procure uma solução tecnicamente adequada e
+compatível com o prazo antes de propor alterações no escopo.
+
+================================================================================
+22. RESULTADO ESPERADO
+================================================================================
+
+Entregar um produto chamado DevTalk AI que permita a um usuário:
+
+1. Entrar na plataforma.
+2. Criar seu perfil.
+3. Personalizar o tutor Alex.
+4. Iniciar uma conversa em inglês.
+5. Falar naturalmente pelo microfone.
+6. Receber respostas faladas em tempo real.
+7. Praticar situações profissionais.
+8. Receber correções.
+9. Encerrar sua sessão.
+10. Consultar o que aprendeu.
+11. Voltar em outro dia.
+12. Encontrar um tutor que utiliza as informações de suas experiências
+    anteriores.
+
+A experiência deverá demonstrar continuidade, personalização e naturalidade.
+
+O projeto deverá ser simples na utilização e sólido na implementação.
+
+PRIORIDADE ABSOLUTA:
+
+Construir um tutor de idiomas que realmente converse, ensine, personalize e
+mantenha memória individual.
+
+Não priorizar quantidade de telas ou funcionalidades secundárias em detrimento
+da qualidade da conversação.
+
+================================================================================
+23. COMANDO FINAL DE EXECUÇÃO
+================================================================================
+
+Com base em toda esta especificação, inicie o desenvolvimento do DevTalk AI.
+
+Não responda apenas com outro planejamento.
+
+Comece analisando o ambiente, identificando os recursos disponíveis e
+estruturando o repositório.
+
+Em seguida, desenvolva os módulos na ordem de prioridade estabelecida.
+
+Sempre apresente um resumo das entregas realizadas, testes executados, falhas
+encontradas e próximos passos.
+
+O resultado deverá ser um MVP real, funcional, organizado e publicável.
+
+CHECKLIST FINAL ANTES DE CONSIDERAR CONCLUÍDO:
+
+[ ] Todos os 20 critérios de aceitação atendidos
+[ ] Todos os checklists de validação dos 7 dias concluídos
+[ ] Documentação completa entregue
+[ ] Aplicação publicada e acessível
+[ ] Monitoramento configurado
+[ ] Plano de contingência testado
+[ ] Limites de custo configurados
+[ ] Plano de comunicação com usuários piloto definido
+[ ] Procedimentos operacionais documentados
+[ ] Relatório de testes finalizado
+
+Data de referência do projeto: 2 de dezembro de 2026.
+Prazo-alvo: 9 de dezembro de 2026.
+Orçamento máximo inicial: R$ 1.500.
+
+================================================================================
+APÊNDICE A: RESUMO DAS MELHORIAS NA VERSÃO 2.0
+================================================================================
+
+Principais Otimizações Implementadas:
+
+1. Plano de Contingência Completo (Seção 13)
+   - Procedimentos para falhas de integração
+   - Limites de gastos emergenciais
+   - Contatos de suporte das APIs
+   - Critérios de decisão claros
+
+2. Métricas de Sucesso Definidas (Seção 14)
+   - KPIs de produto mensuráveis
+   - Métricas de negócio para pós-MVP
+   - Critérios de Go/No-Go para lançamento
+
+3. Monitoramento e Alertas (Seção 12.2)
+   - Logs estruturados
+   - Métricas essenciais
+   - Alertas configuráveis
+   - Limites de gastos diários
+
+4. Cronograma com Checklists (Seção 16)
+   - Tarefas detalhadas por dia
+   - Checklists de validação específicos
+   - Orçamento estimado por dia
+   - Identificação de pontos críticos
+
+5. Plano de Comunicação com Usuários (Seção 19)
+   - Seleção de usuários piloto
+   - Canais de comunicação
+   - Métodos de coleta de feedback
+   - Processo de iteração rápida
+
+6. Procedimentos Operacionais (Seção 20)
+   - Monitoramento diário
+   - Procedimentos de emergência
+   - Backup e recuperação
+   - Rollback
+
+7. Onboarding Otimizado (Módulo 02)
+   - Permitir onboarding mínimo
+   - Opção de completar perfil depois
+   - Reduzir atrito inicial
+
+8. Princípio de Decisão (Seção 1)
+   - Prioridade clara em caso de conflitos
+   - Segurança > Funcionalidade > Prazo
+
+9. Checklist Final (Seção 23)
+   - Validação completa antes de considerar concluído
+   - Todos os aspectos críticos verificados
+
+10. Controle de Custos Reforçado (Seção 12)
+    - Limites diários específicos
+    - Monitoramento contínuo
+    - Modo de economia automático
+
+Benefícios das Otimizações:
+
+- Maior probabilidade de sucesso dentro do prazo
+- Redução de riscos com planos de contingência
+- Melhor controle de custos e qualidade
+- Processo mais estruturado com checklists
+- Comunicação clara com usuários piloto
+- Operação mais segura com procedimentos definidos
+- Decisões mais rápidas com critérios claros
+
+A versão 2.0 mantém o escopo original do MVP, mas adiciona elementos críticos
+para aumentar a probabilidade de entrega bem-sucedida dentro do prazo e
+orçamento.
+
+================================================================================
+APÊNDICE B: ESTRUTURA DE PASTAS SUGERIDA
+================================================================================
+
+devtalk-ai/
+├── src/
+│   ├── components/
+│   │   ├── ui/
+│   │   │   ├── Button.tsx
+│   │   │   ├── Input.tsx
+│   │   │   ├── Card.tsx
+│   │   │   ├── Modal.tsx
+│   │   │   ├── Spinner.tsx
+│   │   │   └── Badge.tsx
+│   │   ├── auth/
+│   │   │   ├── LoginForm.tsx
+│   │   │   ├── RegisterForm.tsx
+│   │   │   └── ForgotPasswordForm.tsx
+│   │   ├── onboarding/
+│   │   │   ├── OnboardingWizard.tsx
+│   │   │   └── OnboardingStep.tsx
+│   │   ├── dashboard/
+│   │   │   ├── DashboardHeader.tsx
+│   │   │   ├── StatsCard.tsx
+│   │   │   └── ActivityList.tsx
+│   │   ├── conversation/
+│   │   │   ├── ConversationRoom.tsx
+│   │   │   ├── MicButton.tsx
+│   │   │   ├── AudioIndicator.tsx
+│   │   │   ├── TranscriptionPanel.tsx
+│   │   │   └── SessionTimer.tsx
+│   │   ├── report/
+│   │   │   ├── SessionReport.tsx
+│   │   │   ├── CorrectionCard.tsx
+│   │   │   └── VocabularyList.tsx
+│   │   └── layout/
+│   │       ├── Header.tsx
+│   │       ├── Sidebar.tsx
+│   │       └── Footer.tsx
+│   ├── pages/
+│   │   ├── Landing.tsx
+│   │   ├── Auth.tsx
+│   │   ├── Onboarding.tsx
+│   │   ├── Dashboard.tsx
+│   │   ├── Conversation.tsx
+│   │   ├── Report.tsx
+│   │   ├── History.tsx
+│   │   ├── Profile.tsx
+│   │   └── Plan.tsx
+│   ├── hooks/
+│   │   ├── useAuth.ts
+│   │   ├── useConversation.ts
+│   │   ├── useAudio.ts
+│   │   ├── useSession.ts
+│   │   └── usePlan.ts
+│   ├── services/
+│   │   ├── supabase.ts
+│   │   ├── openai.ts
+│   │   ├── auth.ts
+│   │   ├── session.ts
+│   │   ├── memory.ts
+│   │   └── usage.ts
+│   ├── types/
+│   │   ├── auth.ts
+│   │   ├── session.ts
+│   │   ├── profile.ts
+│   │   ├── conversation.ts
+│   │   └── plan.ts
+│   ├── utils/
+│   │   ├── constants.ts
+│   │   ├── helpers.ts
+│   │   └── validators.ts
+│   ├── contexts/
+│   │   ├── AuthContext.tsx
+│   │   ├── ThemeContext.tsx
+│   │   └── PlanContext.tsx
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+├── supabase/
+│   ├── migrations/
+│   │   ├── 001_create_profiles.sql
+│   │   ├── 002_create_learning_memory.sql
+│   │   ├── 003_create_sessions.sql
+│   │   ├── 004_create_session_feedback.sql
+│   │   ├── 005_create_usage_ledger.sql
+│   │   ├── 006_create_subscriptions.sql
+│   │   └── 007_create_rls_policies.sql
+│   └── functions/
+│       ├── get-rtc-token/
+│       │   └── index.ts
+│       ├── generate-summary/
+│       │   └── index.ts
+│       ├── update-memory/
+│       │   └── index.ts
+│       └── check-usage-limit/
+│           └── index.ts
+├── public/
+│   ├── favicon.ico
+│   └── assets/
+├── .env.example
+├── .gitignore
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+├── tailwind.config.js
+├── postcss.config.js
+├── README.md
+├── DOCUMENTATION.md
+└── DEPLOYMENT.md
+
+================================================================================
+APÊNDICE C: VARIÁVEIS DE AMBIENTE NECESSÁRIAS
+================================================================================
+
+Arquivo .env.example:
+
+# Supabase
+VITE_SUPABASE_URL=sua_url_do_projeto_supabase
+VITE_SUPABASE_ANON_KEY=sua_chave_anon_do_supabase
+
+# OpenAI (NUNCA expor no frontend)
+# Estas variáveis devem estar APENAS no Supabase Edge Functions
+# OPENAI_API_KEY=sk-...
+# OPENAI_REALTIME_MODEL=gpt-realtime-2.1-mini
+
+# Aplicação
+VITE_APP_URL=http://localhost:5173
+VITE_APP_ENV=development
+
+# Limites (configuráveis)
+VITE_FREE_SESSION_LIMIT=2
+VITE_FREE_SESSION_DURATION=180
+VITE_PREMIUM_SESSION_DURATION=600
+
+================================================================================
+APÊNDICE D: CHECKLIST DE SEGURANÇA
+================================================================================
+
+Antes de publicar, verificar:
+
+[ ] Nenhuma chave secreta no código frontend
+[ ] RLS habilitado em todas as tabelas
+[ ] Políticas RLS testadas (usuário A não acessa dados do usuário B)
+[ ] HTTPS obrigatório em produção
+[ ] Validação de entrada em todos os formulários
+[ ] Rate limiting nas Edge Functions
+[ ] Variáveis de ambiente configuradas corretamente
+[ ] .env não está no controle de versão
+[ ] CORS configurado corretamente
+[ ] Tokens de autenticação com expiração adequada
+[ ] Logs não contêm dados sensíveis
+[ ] Backup do banco de dados configurado
+
+================================================================================
+APÊNDICE E: CONTATOS E RECURSOS
+================================================================================
+
+Documentação:
+- OpenAI Realtime API: https://platform.openai.com/docs/guides/realtime
+- Supabase: https://supabase.com/docs
+- Cloudflare Pages: https://developers.cloudflare.com/pages/
+- WebRTC: https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API
+- React: https://react.dev
+- Vite: https://vitejs.dev
+- Tailwind CSS: https://tailwindcss.com
+
+Status dos serviços:
+- OpenAI: https://status.openai.com
+- Supabase: https://status.supabase.com
+- Cloudflare: https://www.cloudflarestatus.com
+
+Suporte:
+- OpenAI: https://platform.openai.com/support
+- Supabase: https://supabase.com/support
+- Cloudflare: https://www.cloudflare.com/support
+
+================================================================================
+FIM DO DOCUMENTO MESTRE — VERSÃO 2.0 OTIMIZADA
+================================================================================
+
+Documento gerado em: 03 de dezembro de 2026
+Próxima revisão: Após conclusão do MVP (9 de dezembro de 2026)
+Responsável: Equipe de desenvolvimento DevTalk AI
+Status: Aprovado para início de desenvolvimento
+
+================================================================================
+</parameter>
+</invoke>
+</function_calls>
+
+Arquivo criado com sucesso! 📄
+
+**`DEVTALK_AI_DOCUMENTO_MESTRE_v2.0.txt`**
+
+O documento contém **23 seções principais** e **5 apêndices** com:
+
+| Seção | Conteúdo |
+|-------|----------|
+| 1–4 | Instruções, visão do produto, tutor Alex, pedagogia |
+| 5–7 | 6 módulos do MVP, jornada do usuário, UI/UX |
+| 8–9 | Arquitetura técnica (React+Vite+Supabase+OpenAI), banco de dados com schema completo |
+| 10–12 | Memória pedagógica, segurança/LGPD, controle de custos e monitoramento |
+| 13–14 | **Plano de contingência** (5 cenários), **métricas de sucesso** com Go/No-Go |
+| 15–16 | Backlog fora do MVP, **cronograma dia a dia com checklists e orçamento** |
+| 17–18 | 20 critérios de aceitação, entregáveis |
+| 19–20 | **Plano de comunicação com pilotos**, **procedimentos operacionais** |
+| 21–23 | Método de trabalho, resultado esperado, comando final com checklist |
+| Apêndice A | Resumo das melhorias v2.0 |
+| Apêndice B | Estrutura de pastas completa do projeto |
+| Apêndice C | Variáveis de ambiente (.env.example) |
+| Apêndice D | Checklist de segurança pré-publicação |
+| Apêndice E | Contatos e recursos de suporte |
